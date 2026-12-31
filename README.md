@@ -8,7 +8,7 @@
 
 Free-roam driving through a downtown Vancouver built from real map data. Made by Waylon in Unreal Engine 5.9.
 
-[**Download for Windows**](../../releases/latest) · [**Watch the trailer**](media/trailer.mp4) · [Controls](#controls) · [Places to go](#places-to-go) · [How it works](#how-it-works) · [Credits](CREDITS.md)
+[**Download for Windows**](../../releases/latest) · [**Watch the trailer**](#trailer) · [Controls](#controls) · [Places to go](#places-to-go) · [How it works](#how-it-works) · [Credits](CREDITS.md)
 
 </div>
 
@@ -24,11 +24,9 @@ There's no mission to fail and no finish line unless you want one. Pick a street
 
 ## Trailer
 
-<div align="center">
-<a href="media/trailer.mp4"><img src="media/trailer-poster.jpg" alt="Play the trailer: a white SUV on the red brick of Water Street in Gastown at dusk" width="80%"></a>
-<br>
-71 seconds, with sound. Everything in it was filmed in the game. The sharper 1080p version is in <a href="../../releases/latest">Releases</a>.
-</div>
+https://github.com/user-attachments/assets/2bd0ea82-5ed8-4ef1-8291-0c27728121c5
+
+71 seconds, with sound. Everything in it was filmed in the game. The sharper 1080p version is in [Releases](../../releases/latest).
 
 ## What you can do
 
