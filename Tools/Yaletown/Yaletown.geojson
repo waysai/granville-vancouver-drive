@@ -1,0 +1,1238 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Smithe",
+        "a": "OS",
+        "b": "RS",
+        "mode": "one",
+        "length_m": 99.34
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.11848760269254,
+            49.278412209736196
+          ],
+          [
+            -123.11897212182113,
+            49.278726543293146
+          ],
+          [
+            -123.11945789745212,
+            49.27904054068214
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Richards",
+        "a": "RS",
+        "b": "RN",
+        "mode": "one",
+        "length_m": 164.747
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.11945789745212,
+            49.27904054068214
+          ],
+          [
+            -123.12105008373253,
+            49.27798741871093
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Richards",
+        "a": "RN",
+        "b": "RE",
+        "mode": "one",
+        "length_m": 164.773
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12105008373253,
+            49.27798741871093
+          ],
+          [
+            -123.12264238036201,
+            49.27693404059747
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Richards",
+        "a": "RE",
+        "b": "RD",
+        "mode": "one",
+        "length_m": 164.901
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12264238036201,
+            49.27693404059747
+          ],
+          [
+            -123.12423609224068,
+            49.2758799551743
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Richards",
+        "a": "RD",
+        "b": "RK",
+        "mode": "one",
+        "length_m": 165.035
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12423609224068,
+            49.2758799551743
+          ],
+          [
+            -123.12583104003365,
+            49.274824982673586
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Homer",
+        "a": "OS",
+        "b": "ON",
+        "mode": "both",
+        "length_m": 164.835
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.11848760269254,
+            49.278412209736196
+          ],
+          [
+            -123.12008017229142,
+            49.277358228088666
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Homer",
+        "a": "ON",
+        "b": "OE",
+        "mode": "both",
+        "length_m": 164.604
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12008017229142,
+            49.277358228088666
+          ],
+          [
+            -123.12167241953352,
+            49.27630695915627
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Homer",
+        "a": "OE",
+        "b": "OD",
+        "mode": "both",
+        "length_m": 165.011
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12167241953352,
+            49.27630695915627
+          ],
+          [
+            -123.1232664038353,
+            49.27525166336033
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Homer",
+        "a": "OD",
+        "b": "OK",
+        "mode": "both",
+        "length_m": 165.021
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.1232664038353,
+            49.27525166336033
+          ],
+          [
+            -123.12486044367441,
+            49.274196273341474
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Hamilton",
+        "a": "HK",
+        "b": "HD",
+        "mode": "one",
+        "length_m": 165.015
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12431047068603,
+            49.27384001813027
+          ],
+          [
+            -123.12425753440546,
+            49.273874931433575
+          ],
+          [
+            -123.12271349736866,
+            49.27489341580592
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Hamilton",
+        "a": "HD",
+        "b": "HE",
+        "mode": "one",
+        "length_m": 164.976
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12271349736866,
+            49.27489341580592
+          ],
+          [
+            -123.121118740586,
+            49.27594776035522
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Hamilton",
+        "a": "HE",
+        "b": "HN",
+        "mode": "one",
+        "length_m": 164.705
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.121118740586,
+            49.27594776035522
+          ],
+          [
+            -123.11952591787794,
+            49.27699993083262
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Mainland",
+        "a": "MN",
+        "b": "ME",
+        "mode": "one",
+        "length_m": 164.807
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.11897220754433,
+            49.27664157636647
+          ],
+          [
+            -123.12056650069066,
+            49.27558906110979
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Mainland",
+        "a": "ME",
+        "b": "MD",
+        "mode": "one",
+        "length_m": 164.89
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12056650069066,
+            49.27558906110979
+          ],
+          [
+            -123.12216021386583,
+            49.27453512100831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Nelson",
+        "a": "RN",
+        "b": "ON",
+        "mode": "one",
+        "length_m": 99.388
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12105008373253,
+            49.27798741871093
+          ],
+          [
+            -123.12056485630566,
+            49.277672608824325
+          ],
+          [
+            -123.12008017229142,
+            49.277358228088666
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Nelson",
+        "a": "ON",
+        "b": "HN",
+        "mode": "one",
+        "length_m": 56.698
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12008017229142,
+            49.277358228088666
+          ],
+          [
+            -123.11952591787794,
+            49.27699993083262
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Nelson",
+        "a": "HN",
+        "b": "MN",
+        "mode": "one",
+        "length_m": 56.673
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.11952591787794,
+            49.27699993083262
+          ],
+          [
+            -123.11897220754433,
+            49.27664157636647
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Nelson",
+        "a": "MN",
+        "b": "CN",
+        "mode": "one",
+        "length_m": 85.531
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.11897220754433,
+            49.27664157636647
+          ],
+          [
+            -123.11813081113382,
+            49.27610458144374
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Helmcken",
+        "a": "RE",
+        "b": "OE",
+        "mode": "both",
+        "length_m": 99.226
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12264238036201,
+            49.27693404059747
+          ],
+          [
+            -123.12215719591416,
+            49.27661984896706
+          ],
+          [
+            -123.12167241953352,
+            49.27630695915627
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Helmcken",
+        "a": "OE",
+        "b": "HE",
+        "mode": "both",
+        "length_m": 56.738
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12167241953352,
+            49.27630695915627
+          ],
+          [
+            -123.121118740586,
+            49.27594776035522
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Helmcken",
+        "a": "HE",
+        "b": "ME",
+        "mode": "plaza",
+        "length_m": 56.625
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.121118740586,
+            49.27594776035522
+          ],
+          [
+            -123.12056650069066,
+            49.27558906110979
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Davie",
+        "a": "RD",
+        "b": "OD",
+        "mode": "both",
+        "length_m": 99.307
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12423609224068,
+            49.2758799551743
+          ],
+          [
+            -123.12375122432579,
+            49.275565805820065
+          ],
+          [
+            -123.1232664038353,
+            49.27525166336033
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Davie",
+        "a": "OD",
+        "b": "HD",
+        "mode": "both",
+        "length_m": 56.623
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.1232664038353,
+            49.27525166336033
+          ],
+          [
+            -123.12271349736866,
+            49.27489341580592
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Davie",
+        "a": "HD",
+        "b": "MD",
+        "mode": "both",
+        "length_m": 56.65
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12271349736866,
+            49.27489341580592
+          ],
+          [
+            -123.12222287457656,
+            49.274573617122314
+          ],
+          [
+            -123.12216021386583,
+            49.27453512100831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Davie",
+        "a": "MD",
+        "b": "DP",
+        "mode": "both",
+        "length_m": 80.159
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12216021386583,
+            49.27453512100831
+          ],
+          [
+            -123.12204085853033,
+            49.27445785252075
+          ],
+          [
+            -123.12137801910598,
+            49.274027618139726
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Drake",
+        "a": "RK",
+        "b": "OK",
+        "mode": "one",
+        "length_m": 99.387
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12583104003365,
+            49.274824982673586
+          ],
+          [
+            -123.12534518109143,
+            49.274510274332705
+          ],
+          [
+            -123.12486044367441,
+            49.274196273341474
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Drake",
+        "a": "OK",
+        "b": "HK",
+        "mode": "one",
+        "length_m": 56.315
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12486044367441,
+            49.274196273341474
+          ],
+          [
+            -123.12431047068603,
+            49.27384001813027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Drake",
+        "a": "HK",
+        "b": "KP",
+        "mode": "both",
+        "length_m": 63.276
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12431047068603,
+            49.27384001813027
+          ],
+          [
+            -123.1236925385451,
+            49.27343973862345
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Cambie",
+        "a": "CN",
+        "b": "CP",
+        "mode": "both",
+        "length_m": 196.267
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.11813081113382,
+            49.27610458144374
+          ],
+          [
+            -123.11815132619542,
+            49.27608277412548
+          ],
+          [
+            -123.11820948017126,
+            49.2760193075733
+          ],
+          [
+            -123.11826594142153,
+            49.275955186075
+          ],
+          [
+            -123.11832068249763,
+            49.27589042765151
+          ],
+          [
+            -123.11837368969927,
+            49.275825050309685
+          ],
+          [
+            -123.11880350848101,
+            49.275281569690065
+          ],
+          [
+            -123.11913970598536,
+            49.27485644373802
+          ],
+          [
+            -123.11914447452581,
+            49.2748499352995
+          ],
+          [
+            -123.11914948941883,
+            49.27484296785213
+          ],
+          [
+            -123.11915532639954,
+            49.274834848172574
+          ],
+          [
+            -123.1191614225479,
+            49.27482588267767
+          ],
+          [
+            -123.11916536795387,
+            49.27482009470226
+          ],
+          [
+            -123.1191702168717,
+            49.27481271364641
+          ],
+          [
+            -123.11917484638832,
+            49.274805566691555
+          ],
+          [
+            -123.11917932444054,
+            49.27479832094566
+          ],
+          [
+            -123.11918419933247,
+            49.27479031019917
+          ],
+          [
+            -123.11918853994834,
+            49.27478308258503
+          ],
+          [
+            -123.11919264691723,
+            49.274775882197304
+          ],
+          [
+            -123.11919716438655,
+            49.27476788081412
+          ],
+          [
+            -123.11920129804626,
+            49.274760347576546
+          ],
+          [
+            -123.11920500693547,
+            49.27475339946431
+          ],
+          [
+            -123.11920898841451,
+            49.27474547059511
+          ],
+          [
+            -123.11921307967864,
+            49.27473746065578
+          ],
+          [
+            -123.11921645846844,
+            49.2747304499174
+          ],
+          [
+            -123.11922020595146,
+            49.274722404351735
+          ],
+          [
+            -123.11922363860259,
+            49.27471492580771
+          ],
+          [
+            -123.11922831411734,
+            49.274704054794796
+          ],
+          [
+            -123.11923024176369,
+            49.274699582196696
+          ],
+          [
+            -123.11923324803887,
+            49.274692023135614
+          ],
+          [
+            -123.11923645914048,
+            49.27468388817096
+          ],
+          [
+            -123.1192394099027,
+            49.27467611328246
+          ],
+          [
+            -123.11924245546658,
+            49.274667744613524
+          ],
+          [
+            -123.11927955666748,
+            49.27451791842627
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Pacific",
+        "a": "CP",
+        "b": "DP",
+        "mode": "both",
+        "length_m": 162.656
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.11927955666748,
+            49.27451791842627
+          ],
+          [
+            -123.11928391396887,
+            49.274517626082094
+          ],
+          [
+            -123.11933048222501,
+            49.274513979922766
+          ],
+          [
+            -123.11937695296021,
+            49.274509803129234
+          ],
+          [
+            -123.11942329867776,
+            49.27450509573003
+          ],
+          [
+            -123.11946951937617,
+            49.274499857725324
+          ],
+          [
+            -123.11951558758055,
+            49.27449409813885
+          ],
+          [
+            -123.11956150328949,
+            49.274487816970804
+          ],
+          [
+            -123.11960723898459,
+            49.27448100525466
+          ],
+          [
+            -123.11965278093864,
+            49.274473672
+          ],
+          [
+            -123.119971020834,
+            49.2744038901555
+          ],
+          [
+            -123.12137801910598,
+            49.274027618139726
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "street": "Pacific",
+        "a": "DP",
+        "b": "KP",
+        "mode": "both",
+        "length_m": 180.669
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.12137801910598,
+            49.274027618139726
+          ],
+          [
+            -123.12269866729855,
+            49.27369218689329
+          ],
+          [
+            -123.1236925385451,
+            49.27343973862345
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CN",
+        "name": "Cambie / Nelson",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11813081113382,
+          49.27610458144374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CP",
+        "name": "Cambie / Pacific",
+        "signal": "Semi Actuated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11927955666748,
+          49.27451791842627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DP",
+        "name": "Davie / Pacific",
+        "signal": "Semi Actuated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12137801910598,
+          49.274027618139726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HD",
+        "name": "Hamilton / Davie",
+        "signal": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12271349736866,
+          49.27489341580592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HE",
+        "name": "Hamilton / Helmcken",
+        "signal": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.121118740586,
+          49.27594776035522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HK",
+        "name": "Hamilton / Drake",
+        "signal": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12431047068603,
+          49.27384001813027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HN",
+        "name": "Hamilton / Nelson",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11952591787794,
+          49.27699993083262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "KP",
+        "name": "Drake / Pacific",
+        "signal": "Semi Actuated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1236925385451,
+          49.27343973862345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MD",
+        "name": "Mainland / Davie",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12216021386583,
+          49.27453512100831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ME",
+        "name": "Mainland / Helmcken",
+        "signal": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12056650069066,
+          49.27558906110979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MN",
+        "name": "Mainland / Nelson",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11897220754433,
+          49.27664157636647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OD",
+        "name": "Homer / Davie",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1232664038353,
+          49.27525166336033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OE",
+        "name": "Homer / Helmcken",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12167241953352,
+          49.27630695915627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OK",
+        "name": "Homer / Drake",
+        "signal": "Semi Actuated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12486044367441,
+          49.274196273341474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ON",
+        "name": "Homer / Nelson",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12008017229142,
+          49.277358228088666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OS",
+        "name": "Homer / Smithe",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11848760269254,
+          49.278412209736196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RD",
+        "name": "Richards / Davie",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12423609224068,
+          49.2758799551743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RE",
+        "name": "Richards / Helmcken",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12264238036201,
+          49.27693404059747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RK",
+        "name": "Richards / Drake",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12583104003365,
+          49.274824982673586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RN",
+        "name": "Richards / Nelson",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12105008373253,
+          49.27798741871093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RS",
+        "name": "Richards / Smithe",
+        "signal": "Fixed Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11945789745212,
+          49.27904054068214
+        ]
+      }
+    }
+  ],
+  "credit": "Contains information licensed under the Open Government Licence – Vancouver. Direction and access review © OpenStreetMap contributors, ODbL 1.0. See README.md."
+}

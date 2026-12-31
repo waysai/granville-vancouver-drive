@@ -1,0 +1,59 @@
+{
+ "old": {
+  "touching_pairs": 645,
+  "touching_same_look": 0.8047,
+  "looks_within_150m": 1.98,
+  "most_common_look": 0.7088,
+  "different_looks": 2,
+  "looks_by_street": {
+   "W Georgia St": 2.0,
+   "Burrard St": 1.94,
+   "W Pender St": 2.0,
+   "Water St": 2.0,
+   "W Hastings St": 2.0,
+   "Robson St": 2.0,
+   "Granville St": 2.0,
+   "Denman St": 2.0,
+   "Davie St": 1.92,
+   "E Pender St": 1.86
+  }
+ },
+ "new": {
+  "touching_pairs": 645,
+  "touching_same_look": 0.0,
+  "looks_within_150m": 29.03,
+  "most_common_look": 0.0121,
+  "different_looks": 238,
+  "looks_by_street": {
+   "W Georgia St": 21.71,
+   "Burrard St": 26.03,
+   "W Pender St": 29.73,
+   "Water St": 32.07,
+   "W Hastings St": 27.92,
+   "Robson St": 33.89,
+   "Granville St": 31.62,
+   "Denman St": 33.05,
+   "Davie St": 29.36,
+   "E Pender St": 37.86
+  }
+ },
+ "new_plain": {
+  "touching_pairs": 645,
+  "touching_same_look": 0.0093,
+  "looks_within_150m": 16.93,
+  "most_common_look": 0.067,
+  "different_looks": 55,
+  "looks_by_street": {
+   "W Georgia St": 14.64,
+   "Burrard St": 17.23,
+   "W Pender St": 16.64,
+   "Water St": 15.53,
+   "W Hastings St": 15.39,
+   "Robson St": 19.84,
+   "Granville St": 18.67,
+   "Denman St": 17.68,
+   "Davie St": 15.79,
+   "E Pender St": 21.14
+  }
+ }
+}

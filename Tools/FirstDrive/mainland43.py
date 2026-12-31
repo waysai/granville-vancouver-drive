@@ -1,0 +1,40 @@
+"""Run via Editor.ps1. Builds /Game/Yaletown/Generated43/FirstDrive (Phases 3B/3C + 4 + 5A: Fixed MPC_Weather dry/wet roads, 1,361 ISM PNW Maple/Oak/Douglas Fir/Red Cedar trees, darker mossy Stanley Park ground, BC Place Gate A-H lower drum portals, Water/Robson varied bays, 3 CC-BY 4.0 vinish.dev showroom player vehicles + custom alloys, and high-craft Victorian Gastown Steam Clock w/ Roman-numeral dial)."""
+from pathlib import Path
+
+DOWNTOWN = True
+FRONTS = True
+PILOT = True
+DRIVE11 = True
+DRIVE12 = True
+DRIVE13 = True
+DRIVE14 = True
+DRIVE15 = True
+DRIVE16 = True
+DRIVE17 = True
+DRIVE18 = True
+DRIVE19 = True
+DRIVE20 = True
+DRIVE21 = True
+DRIVE22 = True
+DRIVE23 = True
+DRIVE24 = True
+DRIVE25 = True
+DRIVE26 = True
+DRIVE27 = True
+DRIVE28 = True
+DRIVE29 = True
+DRIVE30 = True
+DRIVE31 = True
+DRIVE32 = True
+DRIVE33 = True
+DRIVE34 = True
+DRIVE35 = True
+DRIVE36 = True
+DRIVE37 = True
+DRIVE38 = True
+DRIVE39 = True
+DRIVE41 = True
+DRIVE42 = True
+DRIVE43 = True
+OUTPUT_FOLDER = '/Game/Yaletown/Generated43'
+exec(Path(__file__).with_name('generate.py').read_text(encoding='utf8'))

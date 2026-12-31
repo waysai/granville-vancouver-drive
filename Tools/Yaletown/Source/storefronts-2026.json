@@ -1,0 +1,3047 @@
+[
+ {
+  "store_id": 8301,
+  "address": "1001 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1001",
+  "street": "HAMILTON ST",
+  "address_above_door": "1001 HAMILTON ST",
+  "business_name": "TD Canada Trust",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8301_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12004748877851,
+     49.27701748121789
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12004748877851,
+   "lat": 49.27701748121789
+  }
+ },
+ {
+  "store_id": 8302,
+  "address": "1004 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1004",
+  "street": "HAMILTON ST",
+  "address_above_door": "1004 HAMILTON ST",
+  "business_name": "Bank of Montreal",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8302_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11949373264339,
+     49.27665945582374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11949373264339,
+   "lat": 49.27665945582374
+  }
+ },
+ {
+  "store_id": 8303,
+  "address": "1007 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1007",
+  "street": "HAMILTON ST",
+  "address_above_door": "1007 HAMILTON ST",
+  "business_name": "Skoah",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8303_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12004748877851,
+     49.27701748121789
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12004748877851,
+   "lat": 49.27701748121789
+  }
+ },
+ {
+  "store_id": 8304,
+  "address": "1009 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1009",
+  "street": "HAMILTON ST",
+  "address_above_door": "1009 HAMILTON ST",
+  "business_name": "el Guapo",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8304_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12030521328775,
+     49.276847063836236
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12030521328775,
+   "lat": 49.276847063836236
+  }
+ },
+ {
+  "store_id": 8305,
+  "address": "1010 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1010",
+  "street": "HAMILTON ST",
+  "address_above_door": "1010 HAMILTON ST",
+  "business_name": "123Dough Organic Cafe",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8305_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11949373264339,
+     49.27665945582374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11949373264339,
+   "lat": 49.27665945582374
+  }
+ },
+ {
+  "store_id": 8306,
+  "address": "1011 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1011",
+  "street": "HAMILTON ST",
+  "address_above_door": "1011 HAMILTON ST",
+  "business_name": "The Parlour",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8306_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12030521328775,
+     49.276847063836236
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12030521328775,
+   "lat": 49.276847063836236
+  }
+ },
+ {
+  "store_id": 8307,
+  "address": "1028 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1028",
+  "street": "HAMILTON ST",
+  "address_above_door": "1028 HAMILTON ST",
+  "business_name": "Pierre's",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8307_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11971452841661,
+     49.27651357452384
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11971452841661,
+   "lat": 49.27651357452384
+  }
+ },
+ {
+  "store_id": 8308,
+  "address": "1038 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1038",
+  "street": "HAMILTON ST",
+  "address_above_door": "1038 HAMILTON ST",
+  "business_name": "White Orchid Rejuvenation",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8308_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11993561984282,
+     49.276367690692034
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11993561984282,
+   "lat": 49.276367690692034
+  }
+ },
+ {
+  "store_id": 8309,
+  "address": "1039 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1039",
+  "street": "HAMILTON ST",
+  "address_above_door": "1039 HAMILTON ST",
+  "business_name": "Rivian",
+  "year_recorded": "2026",
+  "general_business_category": "Automotive Goods & Services",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8309_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12056191326971,
+     49.276677258615834
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12056191326971,
+   "lat": 49.276677258615834
+  }
+ },
+ {
+  "store_id": 8311,
+  "address": "1046 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1046",
+  "street": "HAMILTON ST",
+  "address_above_door": "1046 HAMILTON ST",
+  "business_name": "Skin Technique Aesthetics",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8311_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11993561984282,
+     49.276367690692034
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11993561984282,
+   "lat": 49.276367690692034
+  }
+ },
+ {
+  "store_id": 8312,
+  "address": "1050 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1050",
+  "street": "HAMILTON ST",
+  "address_above_door": "1050 HAMILTON ST",
+  "business_name": "Yaletown Dentistry",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8312_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12019341196999,
+     49.27619747855977
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12019341196999,
+   "lat": 49.27619747855977
+  }
+ },
+ {
+  "store_id": 8313,
+  "address": "1060 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1060",
+  "street": "HAMILTON ST",
+  "address_above_door": "1060 HAMILTON ST",
+  "business_name": "Smile Studio",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8313_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12019341196999,
+     49.27619747855977
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12019341196999,
+   "lat": 49.27619747855977
+  }
+ },
+ {
+  "store_id": 8314,
+  "address": "1061 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1061",
+  "street": "HAMILTON ST",
+  "address_above_door": "1061 HAMILTON ST",
+  "business_name": "Terra Nova Medical",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8314_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12092926417485,
+     49.27643444547471
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12092926417485,
+   "lat": 49.27643444547471
+  }
+ },
+ {
+  "store_id": 8315,
+  "address": "1063 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1063",
+  "street": "HAMILTON ST",
+  "address_above_door": "1063 HAMILTON ST",
+  "business_name": "Vacant",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8315_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12092926417485,
+     49.27643444547471
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12092926417485,
+   "lat": 49.27643444547471
+  }
+ },
+ {
+  "store_id": 8316,
+  "address": "1065 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1065",
+  "street": "HAMILTON ST",
+  "address_above_door": "1065 HAMILTON ST",
+  "business_name": "Van Pet Yaletown",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8316_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12092926417485,
+     49.27643444547471
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12092926417485,
+   "lat": 49.27643444547471
+  }
+ },
+ {
+  "store_id": 8317,
+  "address": "1067 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1067",
+  "street": "HAMILTON ST",
+  "address_above_door": "1067 HAMILTON ST",
+  "business_name": "Your Dollar Store With More",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8317_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12092926417485,
+     49.27643444547471
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12092926417485,
+   "lat": 49.27643444547471
+  }
+ },
+ {
+  "store_id": 8318,
+  "address": "1076 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1076",
+  "street": "HAMILTON ST",
+  "address_above_door": "1076 HAMILTON ST",
+  "business_name": "Caviar Skin Clinic",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8318_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12041440994564,
+     49.276051639775744
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12041440994564,
+   "lat": 49.276051639775744
+  }
+ },
+ {
+  "store_id": 8320,
+  "address": "1095 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1095",
+  "street": "HAMILTON ST",
+  "address_above_door": "1095 HAMILTON ST",
+  "business_name": "Blue Water Cafe",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8320_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12115109810856,
+     49.27628796665376
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12115109810856,
+   "lat": 49.27628796665376
+  }
+ },
+ {
+  "store_id": 8321,
+  "address": "1109 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1109",
+  "street": "HAMILTON ST",
+  "address_above_door": "1109 HAMILTON ST",
+  "business_name": "Elisa Wood Fired Grill",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8321_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12163815629313,
+     49.27596588151186
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12163815629313,
+   "lat": 49.27596588151186
+  }
+ },
+ {
+  "store_id": 8323,
+  "address": "1116 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1116",
+  "street": "HAMILTON ST",
+  "address_above_door": "1116 HAMILTON ST",
+  "business_name": "Yaletown Liquor Store",
+  "year_recorded": "2026",
+  "general_business_category": "Convenience Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8323_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12108750498503,
+     49.2756068430661
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12108750498503,
+   "lat": 49.2756068430661
+  }
+ },
+ {
+  "store_id": 8983,
+  "address": "1119 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1119",
+  "street": "HAMILTON ST",
+  "address_above_door": "1119 HAMILTON ST",
+  "business_name": "Luigi & Sons Butcher Shop",
+  "year_recorded": "2026",
+  "general_business_category": "Convenience Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8983_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12163815629313,
+     49.27596588151186
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12163815629313,
+   "lat": 49.27596588151186
+  }
+ },
+ {
+  "store_id": 8327,
+  "address": "1120 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1120",
+  "street": "HAMILTON ST",
+  "address_above_door": "1120 HAMILTON ST",
+  "business_name": "Vacant",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8327_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12130857918497,
+     49.27546059949116
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12130857918497,
+   "lat": 49.27546059949116
+  }
+ },
+ {
+  "store_id": 8326,
+  "address": "1120 HAMILTON ST",
+  "unit": "102",
+  "civic_number": "1120",
+  "street": "HAMILTON ST",
+  "address_above_door": "1120 HAMILTON ST",
+  "business_name": "Barber & Co",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8326_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12130857918497,
+     49.27546059949116
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12130857918497,
+   "lat": 49.27546059949116
+  }
+ },
+ {
+  "store_id": 8325,
+  "address": "1120 HAMILTON ST",
+  "unit": "106",
+  "civic_number": "1120",
+  "street": "HAMILTON ST",
+  "address_above_door": "1120 HAMILTON ST",
+  "business_name": "Dutch Love Cannabis",
+  "year_recorded": "2026",
+  "general_business_category": "Convenience Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8325_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12130857918497,
+     49.27546059949116
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12130857918497,
+   "lat": 49.27546059949116
+  }
+ },
+ {
+  "store_id": 8980,
+  "address": "1128 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1128",
+  "street": "HAMILTON ST",
+  "address_above_door": "1128 HAMILTON ST",
+  "business_name": "The Yaletown Distillery",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8980_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12149283465652,
+     49.27533873608729
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12149283465652,
+   "lat": 49.27533873608729
+  }
+ },
+ {
+  "store_id": 8328,
+  "address": "1132 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1132",
+  "street": "HAMILTON ST",
+  "address_above_door": "1132 HAMILTON ST",
+  "business_name": "Vacant UC",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant UC",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8328_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12149283465652,
+     49.27533873608729
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12149283465652,
+   "lat": 49.27533873608729
+  }
+ },
+ {
+  "store_id": 8329,
+  "address": "1133 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1133",
+  "street": "HAMILTON ST",
+  "address_above_door": "1133 HAMILTON ST",
+  "business_name": "Vacant UC",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant UC",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8329_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1218966686963,
+     49.275794940694674
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1218966686963,
+   "lat": 49.275794940694674
+  }
+ },
+ {
+  "store_id": 8330,
+  "address": "1141 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1141",
+  "street": "HAMILTON ST",
+  "address_above_door": "1141 HAMILTON ST",
+  "business_name": "Vacant UC",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant UC",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8330_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12211096114677,
+     49.27565327409758
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12211096114677,
+   "lat": 49.27565327409758
+  }
+ },
+ {
+  "store_id": 8331,
+  "address": "1150 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1150",
+  "street": "HAMILTON ST",
+  "address_above_door": "1150 HAMILTON ST",
+  "business_name": "Noir Lash Lounge",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8331_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12171383098864,
+     49.27519254938063
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12171383098864,
+   "lat": 49.27519254938063
+  }
+ },
+ {
+  "store_id": 8332,
+  "address": "1150 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1150",
+  "street": "HAMILTON ST",
+  "address_above_door": "1150 HAMILTON ST",
+  "business_name": "Blo Blow Dry Bar",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8332_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12171383098864,
+     49.27519254938063
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12171383098864,
+   "lat": 49.27519254938063
+  }
+ },
+ {
+  "store_id": 8333,
+  "address": "1159 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1159",
+  "street": "HAMILTON ST",
+  "address_above_door": "1159 HAMILTON ST",
+  "business_name": "Vacant",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8333_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12236222291101,
+     49.27548699400125
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12236222291101,
+   "lat": 49.27548699400125
+  }
+ },
+ {
+  "store_id": 8335,
+  "address": "1168 HAMILTON ST",
+  "unit": "104",
+  "civic_number": "1168",
+  "street": "HAMILTON ST",
+  "address_above_door": "1168 HAMILTON ST",
+  "business_name": "The Flying Pig",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8335_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12197166098998,
+     49.27502202916567
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12197166098998,
+   "lat": 49.27502202916567
+  }
+ },
+ {
+  "store_id": 8336,
+  "address": "1168 HAMILTON ST",
+  "unit": "100",
+  "civic_number": "1168",
+  "street": "HAMILTON ST",
+  "address_above_door": "1168 HAMILTON ST",
+  "business_name": "Frilly Lilly",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8336_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12197166098998,
+     49.27502202916567
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12197166098998,
+   "lat": 49.27502202916567
+  }
+ },
+ {
+  "store_id": 8334,
+  "address": "1168 HAMILTON ST",
+  "unit": "101",
+  "civic_number": "1168",
+  "street": "HAMILTON ST",
+  "address_above_door": "1168 HAMILTON ST",
+  "business_name": "Sushi Maro",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8334_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12197166098998,
+     49.27502202916567
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12197166098998,
+   "lat": 49.27502202916567
+  }
+ },
+ {
+  "store_id": 8337,
+  "address": "1188 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1188",
+  "street": "HAMILTON ST",
+  "address_above_door": "1188 HAMILTON ST",
+  "business_name": "West of Woodward",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8337_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12222957433177,
+     49.27485146060717
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12222957433177,
+   "lat": 49.27485146060717
+  }
+ },
+ {
+  "store_id": 8338,
+  "address": "1189 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1189",
+  "street": "HAMILTON ST",
+  "address_above_door": "1189 HAMILTON ST",
+  "business_name": "Brooklyn Clothing",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8338_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12258402042895,
+     49.27534033973383
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12258402042895,
+   "lat": 49.27534033973383
+  }
+ },
+ {
+  "store_id": 8339,
+  "address": "1192 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1192",
+  "street": "HAMILTON ST",
+  "address_above_door": "1192 HAMILTON ST",
+  "business_name": "Pink Lime Cosmopolitan Salon",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8339_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12222957433177,
+     49.27485146060717
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12222957433177,
+   "lat": 49.27485146060717
+  }
+ },
+ {
+  "store_id": 8340,
+  "address": "1193 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1193",
+  "street": "HAMILTON ST",
+  "address_above_door": "1193 HAMILTON ST",
+  "business_name": "Hapa Izakaya",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8340_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1227754875479,
+     49.275213638012836
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1227754875479,
+   "lat": 49.275213638012836
+  }
+ },
+ {
+  "store_id": 8341,
+  "address": "1207 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1207",
+  "street": "HAMILTON ST",
+  "address_above_door": "1207 HAMILTON ST",
+  "business_name": "Grab N Go",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8341_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12319843451438,
+     49.274934295604545
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12319843451438,
+   "lat": 49.274934295604545
+  }
+ },
+ {
+  "store_id": 8342,
+  "address": "1211 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1211",
+  "street": "HAMILTON ST",
+  "address_above_door": "1211 HAMILTON ST",
+  "business_name": "Zab Zaab Thai Cuisine",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8342_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12319843451438,
+     49.274934295604545
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12319843451438,
+   "lat": 49.274934295604545
+  }
+ },
+ {
+  "store_id": 8343,
+  "address": "1222 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1222",
+  "street": "HAMILTON ST",
+  "address_above_door": "1222 HAMILTON ST",
+  "business_name": "Bar None",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8343_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12282238252247,
+     49.27446048485088
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12282238252247,
+   "lat": 49.27446048485088
+  }
+ },
+ {
+  "store_id": 8344,
+  "address": "1226 HAMILTON ST",
+  "unit": "101",
+  "civic_number": "1226",
+  "street": "HAMILTON ST",
+  "address_above_door": "1226 HAMILTON ST",
+  "business_name": "Sole Spa Reflexology",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8344_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12297066063056,
+     49.274387566850365
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12297066063056,
+   "lat": 49.274387566850365
+  }
+ },
+ {
+  "store_id": 8345,
+  "address": "1228 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1228",
+  "street": "HAMILTON ST",
+  "address_above_door": "1228 HAMILTON ST",
+  "business_name": "Rodney's Oyster House",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8345_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12313120227012,
+     49.27431896137761
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12313120227012,
+   "lat": 49.27431896137761
+  }
+ },
+ {
+  "store_id": 8346,
+  "address": "1230 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1230",
+  "street": "HAMILTON ST",
+  "address_above_door": "1230 HAMILTON ST",
+  "business_name": "Vapezilla",
+  "year_recorded": "2026",
+  "general_business_category": "Convenience Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8346_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12329446890745,
+     49.27424952251711
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12329446890745,
+   "lat": 49.27424952251711
+  }
+ },
+ {
+  "store_id": 8347,
+  "address": "1233 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1233",
+  "street": "HAMILTON ST",
+  "address_above_door": "1233 HAMILTON ST",
+  "business_name": "Yaletown Chinese Restaurant",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8347_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12352987212611,
+     49.27471553495345
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12352987212611,
+   "lat": 49.27471553495345
+  }
+ },
+ {
+  "store_id": 8348,
+  "address": "1241 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1241",
+  "street": "HAMILTON ST",
+  "address_above_door": "1241 HAMILTON ST",
+  "business_name": "Salon Soleil",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8348_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1236766607727,
+     49.274618299147505
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1236766607727,
+   "lat": 49.274618299147505
+  }
+ },
+ {
+  "store_id": 8349,
+  "address": "1243 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1243",
+  "street": "HAMILTON ST",
+  "address_above_door": "1243 HAMILTON ST",
+  "business_name": "DES Curl Spa Salon",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8349_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1236766607727,
+     49.274618299147505
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1236766607727,
+   "lat": 49.274618299147505
+  }
+ },
+ {
+  "store_id": 8350,
+  "address": "1257 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1257",
+  "street": "HAMILTON ST",
+  "address_above_door": "1257 HAMILTON ST",
+  "business_name": "Paratha 2 Pasta",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8350_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12397032165124,
+     49.274424407970415
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12397032165124,
+   "lat": 49.274424407970415
+  }
+ },
+ {
+  "store_id": 8352,
+  "address": "1260 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1260",
+  "street": "HAMILTON ST",
+  "address_above_door": "1260 HAMILTON ST",
+  "business_name": "Yaletown Nail Spa",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8352_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12354017556214,
+     49.274145044499825
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12354017556214,
+   "lat": 49.274145044499825
+  }
+ },
+ {
+  "store_id": 8351,
+  "address": "1260 HAMILTON ST",
+  "unit": "101",
+  "civic_number": "1260",
+  "street": "HAMILTON ST",
+  "address_above_door": "1260 HAMILTON ST",
+  "business_name": "Is.Salon",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8351_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12354017556214,
+     49.274145044499825
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12354017556214,
+   "lat": 49.274145044499825
+  }
+ },
+ {
+  "store_id": 8353,
+  "address": "1261 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1261",
+  "street": "HAMILTON ST",
+  "address_above_door": "1261 HAMILTON ST",
+  "business_name": "Tasty Indian Bistro",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8353_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12397032165124,
+     49.274424407970415
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12397032165124,
+   "lat": 49.274424407970415
+  }
+ },
+ {
+  "store_id": 8354,
+  "address": "1269 HAMILTON ST",
+  "unit": "N/A",
+  "civic_number": "1269",
+  "street": "HAMILTON ST",
+  "address_above_door": "1269 HAMILTON ST",
+  "business_name": "Alchemy Kitchen & Bar",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8354_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12397032165124,
+     49.274424407970415
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12397032165124,
+   "lat": 49.274424407970415
+  }
+ },
+ {
+  "store_id": 8414,
+  "address": "1000 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1000",
+  "street": "MAINLAND ST",
+  "address_above_door": "1000 MAINLAND ST",
+  "business_name": "Subway",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8414_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8415,
+  "address": "1002 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1002",
+  "street": "MAINLAND ST",
+  "address_above_door": "1002 MAINLAND ST",
+  "business_name": "Moltaqa",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8415_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8416,
+  "address": "1006 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1006",
+  "street": "MAINLAND ST",
+  "address_above_door": "1006 MAINLAND ST",
+  "business_name": "The Ten Spot Yaletown",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8416_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8417,
+  "address": "1010 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1010",
+  "street": "MAINLAND ST",
+  "address_above_door": "1010 MAINLAND ST",
+  "business_name": "Yaletown Laser & Cosmetic Ct",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8417_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8418,
+  "address": "1011 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1011",
+  "street": "MAINLAND ST",
+  "address_above_door": "1011 MAINLAND ST",
+  "business_name": "The Keg Steakhouse + Bar",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8418_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11949373264339,
+     49.27665945582374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11949373264339,
+   "lat": 49.27665945582374
+  }
+ },
+ {
+  "store_id": 8419,
+  "address": "1012 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1012",
+  "street": "MAINLAND ST",
+  "address_above_door": "1012 MAINLAND ST",
+  "business_name": "Surmesur",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8419_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8420,
+  "address": "1014 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1014",
+  "street": "MAINLAND ST",
+  "address_above_door": "1014 MAINLAND ST",
+  "business_name": "Fine Finds Boutique",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8420_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8421,
+  "address": "1016 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1016",
+  "street": "MAINLAND ST",
+  "address_above_door": "1016 MAINLAND ST",
+  "business_name": "Stripped Wax Bar",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8421_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8422,
+  "address": "1018 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1018",
+  "street": "MAINLAND ST",
+  "address_above_door": "1018 MAINLAND ST",
+  "business_name": "Man Cave Barber Shop",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8422_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8423,
+  "address": "1020 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1020",
+  "street": "MAINLAND ST",
+  "address_above_door": "1020 MAINLAND ST",
+  "business_name": "Sharetea",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8423_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8424,
+  "address": "1022 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1022",
+  "street": "MAINLAND ST",
+  "address_above_door": "1022 MAINLAND ST",
+  "business_name": "Juice Truck Enterprises",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8424_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8425,
+  "address": "1024 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1024",
+  "street": "MAINLAND ST",
+  "address_above_door": "1024 MAINLAND ST",
+  "business_name": "Easy Financial",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8425_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8426,
+  "address": "1025 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1025",
+  "street": "MAINLAND ST",
+  "address_above_door": "1025 MAINLAND ST",
+  "business_name": "Tacofino",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8426_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11971452841661,
+     49.27651357452384
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11971452841661,
+   "lat": 49.27651357452384
+  }
+ },
+ {
+  "store_id": 8428,
+  "address": "1026 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1026",
+  "street": "MAINLAND ST",
+  "address_above_door": "1026 MAINLAND ST",
+  "business_name": "Bartholomew",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8428_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8427,
+  "address": "1026 MAINLAND ST",
+  "unit": "1",
+  "civic_number": "1026",
+  "street": "MAINLAND ST",
+  "address_above_door": "1026 MAINLAND ST",
+  "business_name": "Enamel Dental Clinic",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8427_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8429,
+  "address": "1028 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1028",
+  "street": "MAINLAND ST",
+  "address_above_door": "1028 MAINLAND ST",
+  "business_name": "Yaletown Wellness",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8429_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8430,
+  "address": "1030 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1030",
+  "street": "MAINLAND ST",
+  "address_above_door": "1030 MAINLAND ST",
+  "business_name": "Field & Social",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8430_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8431,
+  "address": "1035 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1035",
+  "street": "MAINLAND ST",
+  "address_above_door": "1035 MAINLAND ST",
+  "business_name": "West Oak",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8431_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11971452841661,
+     49.27651357452384
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11971452841661,
+   "lat": 49.27651357452384
+  }
+ },
+ {
+  "store_id": 8432,
+  "address": "1036 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1036",
+  "street": "MAINLAND ST",
+  "address_above_door": "1036 MAINLAND ST",
+  "business_name": "Angus T",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8432_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8433,
+  "address": "1038 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1038",
+  "street": "MAINLAND ST",
+  "address_above_door": "1038 MAINLAND ST",
+  "business_name": "Okeya",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8433_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1192852194841,
+     49.276092633594374
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1192852194841,
+   "lat": 49.276092633594374
+  }
+ },
+ {
+  "store_id": 8434,
+  "address": "1039 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1039",
+  "street": "MAINLAND ST",
+  "address_above_door": "1039 MAINLAND ST",
+  "business_name": "Banter Room",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8434_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11993561984282,
+     49.276367690692034
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11993561984282,
+   "lat": 49.276367690692034
+  }
+ },
+ {
+  "store_id": 8435,
+  "address": "1043 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1043",
+  "street": "MAINLAND ST",
+  "address_above_door": "1043 MAINLAND ST",
+  "business_name": "The Greek by Anatoli",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8435_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.11993561984282,
+     49.276367690692034
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.11993561984282,
+   "lat": 49.276367690692034
+  }
+ },
+ {
+  "store_id": 8436,
+  "address": "1051 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1051",
+  "street": "MAINLAND ST",
+  "address_above_door": "1051 MAINLAND ST",
+  "business_name": "The Co-operators",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8436_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12019341196999,
+     49.27619747855977
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12019341196999,
+   "lat": 49.27619747855977
+  }
+ },
+ {
+  "store_id": 8437,
+  "address": "1055 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1055",
+  "street": "MAINLAND ST",
+  "address_above_door": "1055 MAINLAND ST",
+  "business_name": "Oshi Nori",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8437_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12019341196999,
+     49.27619747855977
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12019341196999,
+   "lat": 49.27619747855977
+  }
+ },
+ {
+  "store_id": 8438,
+  "address": "1056 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1056",
+  "street": "MAINLAND ST",
+  "address_above_door": "1056 MAINLAND ST",
+  "business_name": "Bombay Brow Bar",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8438_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1200823457287,
+     49.27556631808157
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1200823457287,
+   "lat": 49.27556631808157
+  }
+ },
+ {
+  "store_id": 8451,
+  "address": "1059 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1059",
+  "street": "MAINLAND ST",
+  "address_above_door": "1059 MAINLAND ST",
+  "business_name": "Lux Skin Lab",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8451_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12019341196999,
+     49.27619747855977
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12019341196999,
+   "lat": 49.27619747855977
+  }
+ },
+ {
+  "store_id": 8452,
+  "address": "1060 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1060",
+  "street": "MAINLAND ST",
+  "address_above_door": "1060 MAINLAND ST",
+  "business_name": "Exposure",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8452_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1200823457287,
+     49.27556631808157
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1200823457287,
+   "lat": 49.27556631808157
+  }
+ },
+ {
+  "store_id": 8453,
+  "address": "1062 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1062",
+  "street": "MAINLAND ST",
+  "address_above_door": "1062 MAINLAND ST",
+  "business_name": "EuroNails",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8453_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1200823457287,
+     49.27556631808157
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1200823457287,
+   "lat": 49.27556631808157
+  }
+ },
+ {
+  "store_id": 8454,
+  "address": "1063 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1063",
+  "street": "MAINLAND ST",
+  "address_above_door": "1063 MAINLAND ST",
+  "business_name": "Revolucion Cigar & Fine Gifts",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8454_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12019341196999,
+     49.27619747855977
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12019341196999,
+   "lat": 49.27619747855977
+  }
+ },
+ {
+  "store_id": 8455,
+  "address": "1066 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1066",
+  "street": "MAINLAND ST",
+  "address_above_door": "1066 MAINLAND ST",
+  "business_name": "Bake 49 Brands",
+  "year_recorded": "2026",
+  "general_business_category": "Convenience Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8455_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1200823457287,
+     49.27556631808157
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1200823457287,
+   "lat": 49.27556631808157
+  }
+ },
+ {
+  "store_id": 8456,
+  "address": "1070 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1070",
+  "street": "MAINLAND ST",
+  "address_above_door": "1070 MAINLAND ST",
+  "business_name": "Moods Hairdesign",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8456_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1200823457287,
+     49.27556631808157
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1200823457287,
+   "lat": 49.27556631808157
+  }
+ },
+ {
+  "store_id": 8457,
+  "address": "1072 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1072",
+  "street": "MAINLAND ST",
+  "address_above_door": "1072 MAINLAND ST",
+  "business_name": "Cyn City Beauty",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8457_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1200823457287,
+     49.27556631808157
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1200823457287,
+   "lat": 49.27556631808157
+  }
+ },
+ {
+  "store_id": 8458,
+  "address": "1075 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1075",
+  "street": "MAINLAND ST",
+  "address_above_door": "1075 MAINLAND ST",
+  "business_name": "Stretch Lab",
+  "year_recorded": "2026",
+  "general_business_category": "Entertainment and Leisure",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8458_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12041440994564,
+     49.276051639775744
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12041440994564,
+   "lat": 49.276051639775744
+  }
+ },
+ {
+  "store_id": 8459,
+  "address": "1076 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1076",
+  "street": "MAINLAND ST",
+  "address_above_door": "1076 MAINLAND ST",
+  "business_name": "Hula Poke",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8459_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1200823457287,
+     49.27556631808157
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1200823457287,
+   "lat": 49.27556631808157
+  }
+ },
+ {
+  "store_id": 8460,
+  "address": "1079 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1079",
+  "street": "MAINLAND ST",
+  "address_above_door": "1079 MAINLAND ST",
+  "business_name": "Dovetail",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8460_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12041440994564,
+     49.276051639775744
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12041440994564,
+   "lat": 49.276051639775744
+  }
+ },
+ {
+  "store_id": 8461,
+  "address": "1095 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1095",
+  "street": "MAINLAND ST",
+  "address_above_door": "1095 MAINLAND ST",
+  "business_name": "Earls",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8461_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12063545335037,
+     49.27590579601997
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12063545335037,
+   "lat": 49.27590579601997
+  }
+ },
+ {
+  "store_id": 8462,
+  "address": "1110 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1110",
+  "street": "MAINLAND ST",
+  "address_above_door": "1110 MAINLAND ST",
+  "business_name": "Solis Optics",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8462_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1206947862307,
+     49.275161102503525
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1206947862307,
+   "lat": 49.275161102503525
+  }
+ },
+ {
+  "store_id": 8463,
+  "address": "1111 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1111",
+  "street": "MAINLAND ST",
+  "address_above_door": "1111 MAINLAND ST",
+  "business_name": "Yaletown Brewing Co Pub",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8463_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12108750498503,
+     49.2756068430661
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12108750498503,
+   "lat": 49.2756068430661
+  }
+ },
+ {
+  "store_id": 8978,
+  "address": "1112 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1112",
+  "street": "MAINLAND ST",
+  "address_above_door": "1112 MAINLAND ST",
+  "business_name": "Aburi To-Go",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8978_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1206947862307,
+     49.275161102503525
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1206947862307,
+   "lat": 49.275161102503525
+  }
+ },
+ {
+  "store_id": 8464,
+  "address": "1118 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1118",
+  "street": "MAINLAND ST",
+  "address_above_door": "1118 MAINLAND ST",
+  "business_name": "Minami Restaurant",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8464_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1206947862307,
+     49.275161102503525
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1206947862307,
+   "lat": 49.275161102503525
+  }
+ },
+ {
+  "store_id": 8465,
+  "address": "1123 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1123",
+  "street": "MAINLAND ST",
+  "address_above_door": "1123 MAINLAND ST",
+  "business_name": "Bistro Sakana Japanese Rest.",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8465_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12130857918497,
+     49.27546059949116
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12130857918497,
+   "lat": 49.27546059949116
+  }
+ },
+ {
+  "store_id": 8466,
+  "address": "1127 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1127",
+  "street": "MAINLAND ST",
+  "address_above_door": "1127 MAINLAND ST",
+  "business_name": "Vacant",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8466_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12130857918497,
+     49.27546059949116
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12130857918497,
+   "lat": 49.27546059949116
+  }
+ },
+ {
+  "store_id": 8467,
+  "address": "1128 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1128",
+  "street": "MAINLAND ST",
+  "address_above_door": "1128 MAINLAND ST",
+  "business_name": "Oxygen Yoga & Fitness",
+  "year_recorded": "2026",
+  "general_business_category": "Entertainment and Leisure",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8467_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1206947862307,
+     49.275161102503525
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1206947862307,
+   "lat": 49.275161102503525
+  }
+ },
+ {
+  "store_id": 8468,
+  "address": "1130 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1130",
+  "street": "MAINLAND ST",
+  "address_above_door": "1130 MAINLAND ST",
+  "business_name": "Vacant",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8468_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.1206947862307,
+     49.275161102503525
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.1206947862307,
+   "lat": 49.275161102503525
+  }
+ },
+ {
+  "store_id": 8469,
+  "address": "1131 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1131",
+  "street": "MAINLAND ST",
+  "address_above_door": "1131 MAINLAND ST",
+  "business_name": "The Yaletown Distillery Bar + Kitchen",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8469_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12149283465652,
+     49.27533873608729
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12149283465652,
+   "lat": 49.27533873608729
+  }
+ },
+ {
+  "store_id": 8470,
+  "address": "1141 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1141",
+  "street": "MAINLAND ST",
+  "address_above_door": "1141 MAINLAND ST",
+  "business_name": "Mister Artisan Ice Cream",
+  "year_recorded": "2026",
+  "general_business_category": "Convenience Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8470_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12171383098864,
+     49.27519254938063
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12171383098864,
+   "lat": 49.27519254938063
+  }
+ },
+ {
+  "store_id": 8471,
+  "address": "1144 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1144",
+  "street": "MAINLAND ST",
+  "address_above_door": "1144 MAINLAND ST",
+  "business_name": "Global Atomic Designs",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8471_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12114443084994,
+     49.27487582538738
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12114443084994,
+   "lat": 49.27487582538738
+  }
+ },
+ {
+  "store_id": 8472,
+  "address": "1145 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1145",
+  "street": "MAINLAND ST",
+  "address_above_door": "1145 MAINLAND ST",
+  "business_name": "Dynamic Dental",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8472_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12171383098864,
+     49.27519254938063
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12171383098864,
+   "lat": 49.27519254938063
+  }
+ },
+ {
+  "store_id": 8473,
+  "address": "1152 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1152",
+  "street": "MAINLAND ST",
+  "address_above_door": "1152 MAINLAND ST",
+  "business_name": "Engel & Volkers",
+  "year_recorded": "2026",
+  "general_business_category": "Service Commercial",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8473_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12114443084994,
+     49.27487582538738
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12114443084994,
+   "lat": 49.27487582538738
+  }
+ },
+ {
+  "store_id": 8474,
+  "address": "1165 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1165",
+  "street": "MAINLAND ST",
+  "address_above_door": "1165 MAINLAND ST",
+  "business_name": "Vacant",
+  "year_recorded": "2026",
+  "general_business_category": "Vacant",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8474_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12197166098998,
+     49.27502202916567
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12197166098998,
+   "lat": 49.27502202916567
+  }
+ },
+ {
+  "store_id": 8475,
+  "address": "1175 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1175",
+  "street": "MAINLAND ST",
+  "address_above_door": "1175 MAINLAND ST",
+  "business_name": "Strozzi's Eyewear & Gallery",
+  "year_recorded": "2026",
+  "general_business_category": "Comparison Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8475_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12222957433177,
+     49.27485146060717
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12222957433177,
+   "lat": 49.27485146060717
+  }
+ },
+ {
+  "store_id": 8476,
+  "address": "1185 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1185",
+  "street": "MAINLAND ST",
+  "address_above_door": "1185 MAINLAND ST",
+  "business_name": "Hannam Supermarket",
+  "year_recorded": "2026",
+  "general_business_category": "Convenience Goods",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8476_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12222957433177,
+     49.27485146060717
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12222957433177,
+   "lat": 49.27485146060717
+  }
+ },
+ {
+  "store_id": 8477,
+  "address": "1195 MAINLAND ST",
+  "unit": "N/A",
+  "civic_number": "1195",
+  "street": "MAINLAND ST",
+  "address_above_door": "1195 MAINLAND ST",
+  "business_name": "Starbucks",
+  "year_recorded": "2026",
+  "general_business_category": "Food & Beverage",
+  "bia_name": "Yaletown BIA",
+  "id_year": "8477_2026",
+  "local_area": "Downtown",
+  "geom": {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -123.12222957433177,
+     49.27485146060717
+    ],
+    "type": "Point"
+   },
+   "properties": {}
+  },
+  "geo_point_2d": {
+   "lon": -123.12222957433177,
+   "lat": 49.27485146060717
+  }
+ }
+]

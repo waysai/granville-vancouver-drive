@@ -1,0 +1,178 @@
+[
+ {
+  "index": 0,
+  "name": "red_brick",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.758,
+   0.7506,
+   0.7388
+  ],
+  "rough_avg": 0.8229
+ },
+ {
+  "index": 1,
+  "name": "brown_brick",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7482,
+   0.7492,
+   0.7499
+  ],
+  "rough_avg": 0.7201
+ },
+ {
+  "index": 2,
+  "name": "cream_brick",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.756,
+   0.7503,
+   0.7412
+  ],
+  "rough_avg": 0.6164
+ },
+ {
+  "index": 3,
+  "name": "painted_brick",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7496,
+   0.7492,
+   0.7486
+  ],
+  "rough_avg": 0.5145
+ },
+ {
+  "index": 4,
+  "name": "ashlar_stone",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7551,
+   0.7501,
+   0.7421
+  ],
+  "rough_avg": 0.7925
+ },
+ {
+  "index": 5,
+  "name": "terracotta_block",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7635,
+   0.7515,
+   0.7324
+  ],
+  "rough_avg": 0.3538
+ },
+ {
+  "index": 6,
+  "name": "glazed_tile",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7397,
+   0.7476,
+   0.7603
+  ],
+  "rough_avg": 0.1841
+ },
+ {
+  "index": 7,
+  "name": "smooth_concrete",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7553,
+   0.7501,
+   0.7419
+  ],
+  "rough_avg": 0.7404
+ },
+ {
+  "index": 8,
+  "name": "exposed_aggregate",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7564,
+   0.7505,
+   0.7407
+  ],
+  "rough_avg": 0.7894
+ },
+ {
+  "index": 9,
+  "name": "board_formed_concrete",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7549,
+   0.7501,
+   0.7424
+  ],
+  "rough_avg": 0.8005
+ },
+ {
+  "index": 10,
+  "name": "scored_stucco",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7583,
+   0.7507,
+   0.7385
+  ],
+  "rough_avg": 0.9002
+ },
+ {
+  "index": 11,
+  "name": "wood_lap_siding",
+  "size_m": 3.0,
+  "avg_rgb": [
+   0.7492,
+   0.7492,
+   0.7491
+  ],
+  "rough_avg": 0.4676
+ },
+ {
+  "index": 12,
+  "name": "dark_metal_panel",
+  "size_m": 4.5,
+  "avg_rgb": [
+   0.7402,
+   0.7477,
+   0.7597
+  ],
+  "rough_avg": 0.4089
+ },
+ {
+  "index": 13,
+  "name": "light_composite_panel",
+  "size_m": 4.5,
+  "avg_rgb": [
+   0.7418,
+   0.7474,
+   0.7555
+  ],
+  "rough_avg": 0.3157
+ },
+ {
+  "index": 14,
+  "name": "spandrel_glass",
+  "size_m": 4.5,
+  "avg_rgb": [
+   0.7417,
+   0.7476,
+   0.7577
+  ],
+  "rough_avg": 0.0867
+ },
+ {
+  "index": 15,
+  "name": "curtain_wall_glass",
+  "size_m": 4.5,
+  "avg_rgb": [
+   0.7339,
+   0.7471,
+   0.7676
+  ],
+  "rough_avg": 0.0909
+ }
+]

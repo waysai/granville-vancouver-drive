@@ -1,0 +1,146 @@
+{
+ "Signal_": [
+  35000,
+  true
+ ],
+ "Landmark_SteamClock": [
+  30000,
+  true
+ ],
+ "Landmark_": [
+  400000,
+  true
+ ],
+ "Boat_CruiseShip": [
+  500000,
+  true
+ ],
+ "Boat_BulkFreighter": [
+  500000,
+  false
+ ],
+ "Street_Festoon": [
+  26000,
+  false
+ ],
+ "Street_NightMarket": [
+  26000,
+  true
+ ],
+ "Street_CoveredPatio": [
+  18000,
+  false
+ ],
+ "Street_BikeDock": [
+  15000,
+  false
+ ],
+ "Street_": [
+  12000,
+  false
+ ],
+ "Site_TowerCrane": [
+  250000,
+  true
+ ],
+ "Site_TowerFloor": [
+  200000,
+  true
+ ],
+ "Site_Scaffold": [
+  60000,
+  false
+ ],
+ "Site_": [
+  30000,
+  true
+ ],
+ "Ped_": [
+  15000,
+  false
+ ],
+ "CarP_": [
+  26000,
+  true
+ ],
+ "Car_": [
+  26000,
+  true
+ ],
+ "CarWheel": [
+  12000,
+  false
+ ],
+ "Plants_StreetMaple": [
+  70000,
+  true
+ ],
+ "Plants_FloweringCherry": [
+  70000,
+  true
+ ],
+ "Plants_BareWinterTree": [
+  60000,
+  true
+ ],
+ "Plants_DouglasFir": [
+  200000,
+  true
+ ],
+ "Plants_WesternRedcedar": [
+  200000,
+  true
+ ],
+ "Plants_Ivy": [
+  15000,
+  false
+ ],
+ "Plants_Hedge": [
+  13000,
+  false
+ ],
+ "Plants_Fern": [
+  6000,
+  false
+ ],
+ "Plants_PlanterFill": [
+  6000,
+  false
+ ],
+ "Plants_": [
+  11000,
+  false
+ ],
+ "Transport_StationEntrance": [
+  60000,
+  true
+ ],
+ "Transport_BusWheel": [
+  15000,
+  false
+ ],
+ "Transport_": [
+  90000,
+  false
+ ],
+ "Seawall_": [
+  22000,
+  false
+ ],
+ "Dock_": [
+  60000,
+  false
+ ],
+ "Boat_": [
+  90000,
+  false
+ ],
+ "Park_Bike": [
+  12000,
+  false
+ ],
+ "Park_": [
+  18000,
+  false
+ ]
+}

@@ -1,0 +1,260 @@
+{
+  "lonlat": {
+    "ROBSON HOWE": [
+      -123.12080340829894,
+      49.28199625335289
+    ],
+    "ROBSON GRANVILLE": [
+      -123.1198282455115,
+      49.28136461084049
+    ],
+    "ROBSON SEYMOUR": [
+      -123.11883641880551,
+      49.28072273166487
+    ],
+    "SMITHE HOWE": [
+      -123.12241388954682,
+      49.28095295273769
+    ],
+    "SMITHE GRANVILLE": [
+      -123.12142152941958,
+      49.28031132114311
+    ],
+    "SMITHE SEYMOUR": [
+      -123.12042812016114,
+      49.27966867459451
+    ],
+    "NELSON HOWE": [
+      -123.12400471374615,
+      49.27990003471687
+    ],
+    "NELSON GRANVILLE": [
+      -123.12301382475681,
+      49.279258199216564
+    ],
+    "NELSON SEYMOUR": [
+      -123.12202192972848,
+      49.278616113346835
+    ],
+    "HELMCKEN HOWE": [
+      -123.12559820241381,
+      49.27884558949143
+    ],
+    "HELMCKEN GRANVILLE": [
+      -123.12460642141606,
+      49.278204227254705
+    ],
+    "HELMCKEN SEYMOUR": [
+      -123.12361565661236,
+      49.27756308922863
+    ],
+    "DAVIE HOWE": [
+      -123.12719015447645,
+      49.27779206826449
+    ],
+    "DAVIE GRANVILLE": [
+      -123.12619855223618,
+      49.27715052148511
+    ],
+    "DAVIE SEYMOUR": [
+      -123.1252068243058,
+      49.27650889430645
+    ],
+    "DRAKE HOWE": [
+      -123.12878371315223,
+      49.276737425689234
+    ],
+    "DRAKE GRANVILLE": [
+      -123.12779209585443,
+      49.27609518186459
+    ],
+    "DRAKE SEYMOUR": [
+      -123.12680124793647,
+      49.27545341436151
+    ]
+  },
+  "east_south_m": {
+    "ROBSON HOWE": [
+      44.888,
+      -187.398
+    ],
+    "ROBSON GRANVILLE": [
+      115.705,
+      -117.147
+    ],
+    "ROBSON SEYMOUR": [
+      187.732,
+      -45.757
+    ],
+    "SMITHE HOWE": [
+      -72.066,
+      -71.362
+    ],
+    "SMITHE GRANVILLE": [
+      0.0,
+      0.0
+    ],
+    "SMITHE SEYMOUR": [
+      72.142,
+      71.475
+    ],
+    "NELSON HOWE": [
+      -187.592,
+      45.743
+    ],
+    "NELSON GRANVILLE": [
+      -115.633,
+      117.128
+    ],
+    "NELSON SEYMOUR": [
+      -43.601,
+      188.541
+    ],
+    "HELMCKEN HOWE": [
+      -303.312,
+      163.019
+    ],
+    "HELMCKEN GRANVILLE": [
+      -231.289,
+      234.351
+    ],
+    "HELMCKEN SEYMOUR": [
+      -159.339,
+      305.658
+    ],
+    "DAVIE HOWE": [
+      -418.921,
+      280.191
+    ],
+    "DAVIE GRANVILLE": [
+      -346.91,
+      351.544
+    ],
+    "DAVIE SEYMOUR": [
+      -274.89,
+      422.906
+    ],
+    "DRAKE HOWE": [
+      -534.646,
+      397.489
+    ],
+    "DRAKE GRANVILLE": [
+      -462.634,
+      468.919
+    ],
+    "DRAKE SEYMOUR": [
+      -390.678,
+      540.296
+    ]
+  },
+  "edges": [
+    [
+      "ROBSON HOWE",
+      "ROBSON GRANVILLE"
+    ],
+    [
+      "ROBSON GRANVILLE",
+      "ROBSON SEYMOUR"
+    ],
+    [
+      "SMITHE HOWE",
+      "SMITHE GRANVILLE"
+    ],
+    [
+      "SMITHE GRANVILLE",
+      "SMITHE SEYMOUR"
+    ],
+    [
+      "NELSON HOWE",
+      "NELSON GRANVILLE"
+    ],
+    [
+      "NELSON GRANVILLE",
+      "NELSON SEYMOUR"
+    ],
+    [
+      "HELMCKEN HOWE",
+      "HELMCKEN GRANVILLE"
+    ],
+    [
+      "HELMCKEN GRANVILLE",
+      "HELMCKEN SEYMOUR"
+    ],
+    [
+      "DAVIE HOWE",
+      "DAVIE GRANVILLE"
+    ],
+    [
+      "DAVIE GRANVILLE",
+      "DAVIE SEYMOUR"
+    ],
+    [
+      "DRAKE HOWE",
+      "DRAKE GRANVILLE"
+    ],
+    [
+      "DRAKE GRANVILLE",
+      "DRAKE SEYMOUR"
+    ],
+    [
+      "ROBSON HOWE",
+      "SMITHE HOWE"
+    ],
+    [
+      "SMITHE HOWE",
+      "NELSON HOWE"
+    ],
+    [
+      "NELSON HOWE",
+      "HELMCKEN HOWE"
+    ],
+    [
+      "HELMCKEN HOWE",
+      "DAVIE HOWE"
+    ],
+    [
+      "DAVIE HOWE",
+      "DRAKE HOWE"
+    ],
+    [
+      "ROBSON GRANVILLE",
+      "SMITHE GRANVILLE"
+    ],
+    [
+      "SMITHE GRANVILLE",
+      "NELSON GRANVILLE"
+    ],
+    [
+      "NELSON GRANVILLE",
+      "HELMCKEN GRANVILLE"
+    ],
+    [
+      "HELMCKEN GRANVILLE",
+      "DAVIE GRANVILLE"
+    ],
+    [
+      "DAVIE GRANVILLE",
+      "DRAKE GRANVILLE"
+    ],
+    [
+      "ROBSON SEYMOUR",
+      "SMITHE SEYMOUR"
+    ],
+    [
+      "SMITHE SEYMOUR",
+      "NELSON SEYMOUR"
+    ],
+    [
+      "NELSON SEYMOUR",
+      "HELMCKEN SEYMOUR"
+    ],
+    [
+      "HELMCKEN SEYMOUR",
+      "DAVIE SEYMOUR"
+    ],
+    [
+      "DAVIE SEYMOUR",
+      "DRAKE SEYMOUR"
+    ]
+  ]
+}

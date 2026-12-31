@@ -1,0 +1,57 @@
+# Yaletown façade field guide
+
+**First pass, 25 December 2026** · [Locator](Frontages.svg) · [105 storefront records](Storefronts.csv) · [Street layers](Streets.html)
+
+Start with the corner at 1195 Mainland. At the proposed spawn the car faces Davie, so the first recognisable features are a projecting sign, patio edge and overhead steelwork on the right. The brewery and most of the restaurant row are behind the car. They matter most on the return from Nelson. Test both views before adding detail to the upper floors.
+
+## Reading the evidence
+
+The [City storefront inventory](https://opendata.vancouver.ca/explore/dataset/storefronts-inventory/) records 105 premises across the 1000 and 1100 blocks of Mainland and 1000–1200 blocks of Hamilton. It lists 41 food and beverage entries in spring 2026. The 105 records share just 36 parcel points. The CSV uses 32 matching OpenStreetMap venue points where available. Neither dataset fixes the position of a door. Footprint IDs are spatial matches to 2015 polygons, subject to redevelopment and party-wall checks.
+
+**Document** indicates a written source such as a project specification, heritage report or tenant address. **Photo lead** indicates a detail from an indexed image description. These leads need direct visual confirmation, especially colour, lighting, lettering and season. **Build** describes a proposed reconstruction. No original photographs, logos or third-party textures are bundled.
+
+## Mainland • Davie toward Nelson
+
+| Map | Address | Evidence | Build and check |
+|---|---|---|---|
+| 01 | 1195 Mainland · Starbucks | **Document** [Corner leasing record](https://www.williamwright.ca/properties/1195-mainland-street/) identifies a café and patio. **Photo lead** [Corner view](https://4travel.jp/os_shisetsu/10483594) and [patio](https://www.tripadvisor.com.br/Restaurant_Review-g154943-d8780311-Reviews-Starbucks-Vancouver_British_Columbia.html) suggest broad corner glazing, a metal canopy, green umbrellas and a circular hanging sign. | Give the canopy a visible underside and separate the sign from the glass. Check its edge-on silhouette at spawn. Keep umbrellas removable for rain and the sign face replaceable. |
+| 02 | 1185 and 1175 Mainland · Hannam and Strozzi | **Document** [Hannam’s directory](https://hannamsm.com/location.php/index.php) lists its express shop at 1185. The City maps the grocery, eyewear shop and café to one point. The pin follows the eyewear POI. | Preserve space for separate shopfronts. Check which entrances face the street before dividing windows or setting the sign widths. |
+| 03 | 1141 Mainland · Mister | **Photo lead** [Shop exterior](https://www.yellowpages.ca/bus/British-Columbia/Vancouver/Mister-Artisan-Ice-Cream/101333071.html) suggests narrow dark framing and a translucent cover. [Georgia Straight](https://ssl.straight.com/food/719181/photos-mister-offers-flavourful-liquid-nitrogen-ice-cream-yaletown) gives an interior reference. | Use a bright counter silhouette behind glass. Keep the dock stairs visible from the street. |
+| 04 | 1131 Mainland · Ray’s | **Document** [Tenant address](https://raysrestaurant.com/locations/) supersedes the spring Distillery entry for this pass. [Restaurant description](https://raysrestaurant.com/articles/rays-yaletown-press-coverage/) describes an enclosed patio, timber beams, exposed masonry and layered lighting. | Put separate light sources behind the patio screen and deeper at the bar. Test both reflections from a moving camera. |
+| 05 | 1127 Mainland · Rosalia Osteria | **Document** [Scout, November 3, 2026](https://scoutmagazine.ca/rosalia-osteria-yaletown-vancouver-opening/) describes a 600 sq ft fit-out and a planned November 6 opening. Spring inventory listed a vacancy. | Keep this small unit distinct from Ray’s on the same footprint. Confirm fascia and doorway before final artwork. |
+| 06 | 1111 Mainland · Yaletown Brewing Company | **Photo lead** [Floorspace](https://www.floorspace.ca/insights/neighbourhood-guide-yaletown/) and [patio view](https://www.adamjamesrealty.com/yaletown) suggest a metal sign, red banners, glass canopy, planters and brick paving. | Give the projecting sign and banners different depths. Keep the turn into Helmcken plaza pedestrian-only. |
+| 07 | 1118 Mainland · Minami | **Photo lead** [Venue gallery](https://www.minamirestaurant.com/events) suggests tall glazing, wood finishes and pendant pools inside. Private rooms may be invisible from the street. | Use a shallow dining-room silhouette on the opposite side of Mainland. Verify window spacing and avoid copying murals. |
+| 08 | 1095 Mainland · Earls | **Photo lead** [Address-specific patio gallery](https://www.tripadvisor.com/Restaurant_Review-g154943-d3600989-Reviews-Earls-Vancouver_British_Columbia.html) suggests string lights, umbrellas and planting. | Keep point highlights above table height and separate from the brewery banners across the plaza. Confirm winter arrangement. |
+| 09 | 1043 Mainland · The Greek | **Photo lead** [Entrance](https://www.yellowpages.ca/bus/British-Columbia/Vancouver/The-Greek-by-Anatoli/101002067.html) and [storefront](https://noshandnibble.blog/greek-by-anatoli-happy-hour-review-vancouver/) suggest red trim, dark lettering on a pale board and planters. | Reserve the red accent for the entrance. Test sign contrast without making the whole panel emissive. |
+
+**Hold 1123 Mainland.** [Bistro Sakana’s reported closure](https://dailyhive.com/vancouver/bistro-sakana-vancouver) conflicts with the spring listing. [Reporting on a possible successor](https://nomsmagazine.com/new-mandys-yaletown-spotted/) does not establish the finished frontage. Keep the tenant panel removable. Do not infer a change to 1128 Hamilton from the separate 1131 Mainland entry.
+
+## Hamilton • driving from Davie toward Nelson
+
+| Map | Address | Evidence | Build and check |
+|---|---|---|---|
+| 10 | 1193 Hamilton · Hapa Izakaya | **Document** [Operator](https://hapaizakaya.com/locations-yaletown/) confirms the address. **Photo lead** [2010 entrance](https://shirleysees.blogspot.com/2010/04/hapa-izakaya-yaletown-restaurant-with.html) shows a possible banner over a glazed door. | Treat the banner as historical. Test a lit entrance on the left immediately after the turn. |
+| 11 | 1168 Hamilton · The Flying Pig | **Document** [Heritage record](https://www.heritagesitefinder.ca/location/1168-hamilton-st-vancouver-bc) identifies a five-storey brick warehouse from 1912. [Patio installer](https://www.atriadesigns.ca/projects/the-flying-pig/yaletown) describes four double parasols with LEDs and gutters. **Photo lead** [Gallery](https://theflyingpigvan.com/gallery/) suggests a long sign over windows and timber planters. | Build four repeating supports with gutters. Light underneath the parasols and leave the upper brick darker. Check the other tenants sharing this address. |
+| 12 | 1109 Hamilton · Elisa | **Document** [Patio installer](https://www.atriadesigns.ca/projects/elisa/yaletown) describes three louvred covers, heaters and retractable screens with clear panels. **Photo lead** [Millwork contractor](https://www.peregrine.build/elisa-yaletown-vancouver) suggests pale glass lettering and warm bar shelving. | Give each bay a separate roof and screen. Use dim interior reflections in closed panels. Keep the entrance readable between supports. |
+| 13 | 1095 Hamilton · Blue Water Cafe | **Document** [January 2022 floor plan](https://www.bluewatercafe.net/content/pdf/BlueWaterCafe_FloorPlans_Jan_2022.pdf#page=1) confirms a sheltered, heated terrace. **Photo lead** [Older patio reference](https://blog.livedoor.jp/password11/archives/55639661.html) suggests a blue name awning, umbrella fabric and a luminous sign. | Use the terrace as the main silhouette. Verify the sign technology and blue fabric before fixing colour or brightness. |
+| 14 | 1011 Hamilton · The Parlour | **Photo lead** [Evening patio](https://vieamaggi.com/food/the-parlour/) suggests railings, umbrellas, planting and a freestanding menu. | Use fine rail silhouettes to break up the last stretch before Nelson. Keep the pedestrian path clear. |
+| 15 | 1228 Hamilton · Rodney’s Oyster House | **Photo lead** [Property listing](https://www.cbre.ca/en/properties/office/details/CA-Plus-419296/1228-hamilton-street-vancouver-british-columbia-v6b-6l2) and [exterior gallery](https://triple.guide/restaurants/6757f9df-0d0c-4ed9-902e-564dd5e5b22b) suggest brick, a light door and vertical signs flanking a display window. | Save this secondary reference for the Drake approach. Check sign orientation before placing it. |
+
+## Brickwork and loading docks
+
+- [1132 Hamilton, City heritage report, pp. 3 and 7–8](https://council.vancouver.ca/20100323/documents/phea1.pdf#page=3) distinguishes brick piers and concrete lintels on Hamilton from a cement-coated Mainland elevation. It describes neighbouring projecting canopies and proposals for transoms and replacement cornices. Do not apply the restoration drawings as a verified current survey. Model the paired faces separately.
+- [1028 Hamilton](https://www.heritagesitefinder.ca/location/1028-hamilton-st-vancouver-bc) is documented as a four-storey brick building from 1911. [1038 Hamilton](https://www.heritagesitefinder.ca/location/1038-hamilton-st-vancouver-bc) has a documented rear loading dock on Mainland. Use a continuous shell with independent doorway, step and canopy modules on each elevation.
+- [City access study](https://vancouver.ca/files/cov/2018-03-22-yaletown-emergency-access-update.pdf) documents the relationship between angled parking and dock fronts. Keep the four estimated raised walks from the street layer as guides until individual stair landings and breaks are confirmed.
+
+## First rainy-night camera checks
+
+1. At the spawn, look along Mainland toward Davie and then back toward Helmcken. Check the café blade sign, canopy edge and dock steps against parked-car roofs.
+2. Turn onto Hamilton. Compare the four parasol units on the right to the three louvred bays on the left. Test separate light pools for the doors, covered tables and back bars.
+3. Return down Mainland. Check the transition from Earls to the brewery at Helmcken and the narrower units south of the plaza. Keep the wet paving brighter under open sky than under deep covers.
+4. For initial lighting tests only, try 2700–3000 K dining-room lights with cooler ambient sky light. Compare identical camera exposures with the signs on and off. These are art choices. No measured lux, colour temperatures, canopy dimensions or verified winter-night photographs are available in this pass.
+
+## Credits and reproducibility
+
+Contains information licensed under the [Open Government Licence – Vancouver](https://opendata.vancouver.ca/pages/licence/). Venue points © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The combined locator database is supplied under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Photographs and commercial artwork remain reference links only. Use original placeholder sign graphics while rights and present-day appearance are being checked.
+
+Run `uv run --no-project --with shapely python storefronts.py` from Tools/Yaletown using the saved City and OSM subsets. Then run `python frontage_map.py`. The CSV preserves spring names and later notes separately. Use store_id to join back to the City snapshot and footprint_candidate to join buildings.json. Do not move a doorway to a locator pin.

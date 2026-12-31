@@ -1,0 +1,31 @@
+link,street,left_m,right_m,width_m,paired_samples,method
+OS-RS,Smithe,7.48,6.47,13.95,7,paired sidewalk paths
+RS-RN,Richards,6.07,8.64,14.71,7,paired sidewalk paths
+RN-RE,Richards,6.74,8.96,15.7,7,paired sidewalk paths
+RE-RD,Richards,6.38,8.78,15.16,7,paired sidewalk paths
+RD-RK,Richards,6.38,8.92,15.3,7,paired sidewalk paths
+OS-ON,Homer,5.72,8.32,14.04,7,paired sidewalk paths
+ON-OE,Homer,5.91,8.62,14.53,7,paired sidewalk paths
+OE-OD,Homer,5.7,8.56,14.26,7,paired sidewalk paths
+OD-OK,Homer,5.94,9.17,15.11,7,paired sidewalk paths
+HK-HD,Hamilton,5.71,6.68,12.39,6,paired sidewalk paths
+HD-HE,Hamilton,5.03,6.44,11.47,7,paired sidewalk paths
+HE-HN,Hamilton,5.96,6.46,12.42,7,paired sidewalk paths
+MN-ME,Mainland,7.0,4.81,11.81,7,paired sidewalk paths
+ME-MD,Mainland,6.45,4.4,10.85,7,paired sidewalk paths
+RN-ON,Nelson,6.03,8.58,14.61,7,paired sidewalk paths
+ON-HN,Nelson,6.72,8.04,14.76,6,paired sidewalk paths
+HN-MN,Nelson,7.47,7.49,14.96,7,paired sidewalk paths
+MN-CN,Nelson,6.88,7.86,14.74,7,paired sidewalk paths
+RE-OE,Helmcken,5.97,7.04,13.01,7,paired sidewalk paths
+OE-HE,Helmcken,6.37,6.4,12.77,7,paired sidewalk paths
+RD-OD,Davie,7.03,7.2,14.23,7,paired sidewalk paths
+OD-HD,Davie,6.72,7.46,14.18,7,paired sidewalk paths
+HD-MD,Davie,6.85,7.92,14.77,7,paired sidewalk paths
+MD-DP,Davie,8.18,9.14,17.32,5,paired sidewalk paths
+RK-OK,Drake,7.06,7.62,14.68,7,paired sidewalk paths
+OK-HK,Drake,7.41,8.28,15.69,7,paired sidewalk paths
+HK-KP,Drake,7.86,8.0,15.86,5,paired sidewalk paths
+CN-CP,Cambie,10.98,12.97,23.95,7,paired sidewalk paths
+CP-DP,Pacific,11,11,22,0,prototype fallback
+DP-KP,Pacific,11,11,22,0,prototype fallback

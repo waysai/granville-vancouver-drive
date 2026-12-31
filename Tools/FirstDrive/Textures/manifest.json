@@ -1,0 +1,173 @@
+{
+  "asphalt": {
+    "asset_id": "asphalt_03",
+    "resolution": "4k",
+    "url": "https://polyhaven.com/a/asphalt_03",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "asphalt_diffuse_4k.jpg",
+      "normal": "asphalt_normal_4k.jpg",
+      "rough": "asphalt_rough_4k.jpg"
+    }
+  },
+  "brick": {
+    "asset_id": "red_brick_03",
+    "resolution": "4k",
+    "url": "https://polyhaven.com/a/red_brick_03",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "brick_diffuse_4k.jpg",
+      "normal": "brick_normal_4k.jpg",
+      "rough": "brick_rough_4k.jpg"
+    }
+  },
+  "concrete": {
+    "asset_id": "concrete_pavement",
+    "resolution": "4k",
+    "url": "https://polyhaven.com/a/concrete_pavement",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "concrete_diffuse_4k.jpg",
+      "normal": "concrete_normal_4k.jpg",
+      "rough": "concrete_rough_4k.jpg"
+    }
+  },
+  "timber": {
+    "asset_id": "weathered_planks",
+    "url": "https://polyhaven.com/a/weathered_planks",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "timber_diffuse.jpg",
+      "normal": "timber_normal.jpg",
+      "rough": "timber_rough.jpg"
+    }
+  },
+  "stone": {
+    "asset_id": "concrete_wall_004",
+    "url": "https://polyhaven.com/a/concrete_wall_004",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "stone_diffuse.jpg",
+      "normal": "stone_normal.jpg",
+      "rough": "stone_rough.jpg"
+    }
+  },
+  "metal": {
+    "asset_id": "metal_plate",
+    "url": "https://polyhaven.com/a/metal_plate",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "metal_diffuse.jpg",
+      "normal": "metal_normal.jpg",
+      "rough": "metal_rough.jpg"
+    }
+  },
+  "bark": {
+    "asset_id": "bark_brown_01",
+    "url": "https://polyhaven.com/a/bark_brown_01",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "bark_diffuse.jpg",
+      "normal": "bark_normal.jpg",
+      "rough": "bark_rough.jpg"
+    }
+  },
+  "plaster": {
+    "asset_id": "white_stucco_02",
+    "url": "https://polyhaven.com/a/white_stucco_02",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "plaster_diffuse.jpg",
+      "normal": "plaster_normal.jpg",
+      "rough": "plaster_rough.jpg"
+    }
+  },
+  "forest_floor": {
+    "asset_id": "forest_floor",
+    "resolution": "2k",
+    "url": "https://polyhaven.com/a/forest_floor",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "forest_floor_diffuse.jpg",
+      "normal": "forest_floor_normal.jpg",
+      "rough": "forest_floor_rough.jpg"
+    }
+  },
+  "rock_cliff": {
+    "asset_id": "cliff_side",
+    "resolution": "2k",
+    "url": "https://polyhaven.com/a/cliff_side",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "rock_cliff_diffuse.jpg",
+      "normal": "rock_cliff_normal.jpg",
+      "rough": "rock_cliff_rough.jpg"
+    }
+  },
+  "corrugated": {
+    "asset_id": "corrugated_iron_02",
+    "resolution": "2k",
+    "url": "https://polyhaven.com/a/corrugated_iron_02",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "corrugated_diffuse.jpg",
+      "normal": "corrugated_normal.jpg",
+      "rough": "corrugated_rough.jpg"
+    }
+  },
+  "ashlar_stone": {
+    "asset_id": "large_sandstone_blocks",
+    "resolution": "2k",
+    "url": "https://polyhaven.com/a/large_sandstone_blocks",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "ashlar_stone_diffuse.jpg",
+      "normal": "ashlar_stone_normal.jpg",
+      "rough": "ashlar_stone_rough.jpg"
+    }
+  },
+  "beach_sand": {
+    "asset_id": "coast_sand_01",
+    "resolution": "2k",
+    "url": "https://polyhaven.com/a/coast_sand_01",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "beach_sand_diffuse.jpg",
+      "normal": "beach_sand_normal.jpg",
+      "rough": "beach_sand_rough.jpg"
+    }
+  },
+  "snow": {
+    "asset_id": "snow_02",
+    "resolution": "2k",
+    "url": "https://polyhaven.com/a/snow_02",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "snow_diffuse.jpg",
+      "normal": "snow_normal.jpg",
+      "rough": "snow_rough.jpg"
+    }
+  },
+  "bridge_concrete": {
+    "asset_id": "concrete_wall_008",
+    "resolution": "2k",
+    "url": "https://polyhaven.com/a/concrete_wall_008",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "bridge_concrete_diffuse.jpg",
+      "normal": "bridge_concrete_normal.jpg",
+      "rough": "bridge_concrete_rough.jpg"
+    }
+  },
+  "painted_steel": {
+    "asset_id": "painted_metal_shutter",
+    "resolution": "2k",
+    "url": "https://polyhaven.com/a/painted_metal_shutter",
+    "license": "CC0 1.0",
+    "files": {
+      "diffuse": "painted_steel_diffuse.jpg",
+      "normal": "painted_steel_normal.jpg",
+      "rough": "painted_steel_rough.jpg"
+    }
+  }
+}

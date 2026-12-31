@@ -1,0 +1,2050 @@
+{
+  "type": "FeatureCollection",
+  "links": [
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar"
+    },
+    {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar"
+    },
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://datacube.services.geo.ca/pgstac/api/"
+    },
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar/items"
+    }
+  ],
+  "features": [
+    {
+      "id": "BC-Vancouver_Island_Sunshine_Coast_2018-1m",
+      "bbox": [
+        -128.65559554461427,
+        47.40395746144002,
+        -122.1866383984861,
+        52.09735563210113
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar/items/BC-Vancouver_Island_Sunshine_Coast_2018-1m"
+        }
+      ],
+      "assets": {
+        "dsm": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Vancouver_Island_Sunshine_Coast_2018-1m-dsm.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Digital Surface Model (COG) / Modèle numérique de surface (COG)",
+          "nodata": -32767.0,
+          "data_type": "float32",
+          "description": "Digital Surface Model derived from Airborne LiDAR acquisition / Modèle numérique de surface dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "dtm": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Vancouver_Island_Sunshine_Coast_2018-1m-dtm.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Digital Terrain Model (COG) / Modèle numérique de terrain (COG)",
+          "nodata": -32767.0,
+          "data_type": "float32",
+          "description": "Digital Terrain Model derived from Airborne LiDAR acquisition / Modèle numérique de terrain dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "extent": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Vancouver_Island_Sunshine_Coast_2018-1m-extent.geojson",
+          "type": "application/geo+json",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Boundary of the LiDAR project extent / Limite de l'étendue du projet LiDAR",
+          "description": "Boundary of the the available data / Limite des données disponibles"
+        },
+        "dsm-vrt": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Vancouver_Island_Sunshine_Coast_2018-1m-dsm.vrt",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Digital Surface Model (VRT) / Modèle numérique de surface (VRT)",
+          "description": "Digital Surface Model derived from Airborne LiDAR acquisition / Modèle numérique de surface dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "dtm-vrt": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Vancouver_Island_Sunshine_Coast_2018-1m-dtm.vrt",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Digital Terrain Model (VRT) / Modèle numérique de terrain (VRT)",
+          "description": "Digital Terrain Model derived from Airborne LiDAR acquisition / Modèle numérique de terrain dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "coverage": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Vancouver_Island_Sunshine_Coast_2018-1m-coverage.gpkg",
+          "type": "application/geopackage+sqlite3",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Data Coverage / Couverture des données",
+          "description": "Detailed vector extent of the DEM coverage / Étendues vectorielles détaillées de la couverture des MNE"
+        },
+        "thumbnail": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Vancouver_Island_Sunshine_Coast_2018-1m-thumbnail.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail / Aperçu",
+          "description": "Thumbnail of the DEM / Aperçu de la couverture du MNE"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.1866383984861,
+              48.59112477857181
+            ],
+            [
+              -124.82030321215113,
+              52.09735563210113
+            ],
+            [
+              -128.65559554461427,
+              50.7908145749911
+            ],
+            [
+              -125.79391885347323,
+              47.40395746144002
+            ],
+            [
+              -122.1866383984861,
+              48.59112477857181
+            ]
+          ]
+        ]
+      },
+      "collection": "hrdem-lidar",
+      "properties": {
+        "created": "2024-01-16T14:29:37Z",
+        "updated": "2026-11-26T15:27:50Z",
+        "datetime": "2019-10-01T12:00:00Z",
+        "proj:code": "EPSG:3979",
+        "proj:epsg": 3979,
+        "collection": "hrdem-lidar",
+        "proj:shape": [
+          430547,
+          300978
+        ],
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -1948138.0,
+                377288.0
+              ],
+              [
+                -1948138.0,
+                807835.0
+              ],
+              [
+                -2249116.0,
+                807835.0
+              ],
+              [
+                -2249116.0,
+                377288.0
+              ],
+              [
+                -1948138.0,
+                377288.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          1.0,
+          0.0,
+          -2249116.0,
+          0.0,
+          -1.0,
+          807835.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.2.0/schema.json"
+      ]
+    },
+    {
+      "id": "BC-Lower_Mainland_2016-1m",
+      "bbox": [
+        -123.29462,
+        49.000011,
+        -121.33607,
+        49.512516
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar/items/BC-Lower_Mainland_2016-1m"
+        }
+      ],
+      "assets": {
+        "dsm": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Lower_Mainland_2016-1m-dsm.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Digital Surface Model (COG) / Modèle numérique de surface (COG)",
+          "nodata": -32767.0,
+          "data_type": "float32",
+          "description": "Digital Surface Model derived from Airborne LiDAR acquisition / Modèle numérique de surface dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "dtm": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Lower_Mainland_2016-1m-dtm.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Digital Terrain Model (COG) / Modèle numérique de terrain (COG)",
+          "nodata": -32767.0,
+          "data_type": "float32",
+          "description": "Digital Terrain Model derived from Airborne LiDAR acquisition / Modèle numérique de terrain dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "extent": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Lower_Mainland_2016-1m-extent.geojson",
+          "type": "application/geo+json",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Boundary of the LiDAR project extent / Limite de l'étendue du projet LiDAR",
+          "description": "Boundary of the the available data / Limite des données disponibles"
+        },
+        "dsm-vrt": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Lower_Mainland_2016-1m-dsm.vrt",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Digital Surface Model (VRT) / Modèle numérique de surface (VRT)",
+          "description": "Digital Surface Model derived from Airborne LiDAR acquisition / Modèle numérique de surface dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "dtm-vrt": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Lower_Mainland_2016-1m-dtm.vrt",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Digital Terrain Model (VRT) / Modèle numérique de terrain (VRT)",
+          "description": "Digital Terrain Model derived from Airborne LiDAR acquisition / Modèle numérique de terrain dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "coverage": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Lower_Mainland_2016-1m-coverage.gpkg",
+          "type": "application/geopackage+sqlite3",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Data Coverage / Couverture des données",
+          "description": "Detailed vector extent of the DEM coverage / Étendues vectorielles détaillées de la couverture des MNE"
+        },
+        "thumbnail": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/BC-Lower_Mainland_2016-1m-thumbnail.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail / Aperçu",
+          "description": "Thumbnail of the DEM / Aperçu de la couverture du MNE"
+        }
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -122.033322,
+                49.006313
+              ],
+              [
+                -122.006518,
+                49.006167
+              ],
+              [
+                -122.00614,
+                49.014891
+              ],
+              [
+                -121.992699,
+                49.015326
+              ],
+              [
+                -121.992154,
+                49.023719
+              ],
+              [
+                -121.978427,
+                49.024802
+              ],
+              [
+                -121.978325,
+                49.032685
+              ],
+              [
+                -121.951849,
+                49.032733
+              ],
+              [
+                -121.950576,
+                49.041619
+              ],
+              [
+                -121.931754,
+                49.041711
+              ],
+              [
+                -121.920868,
+                49.050637
+              ],
+              [
+                -121.895597,
+                49.050144
+              ],
+              [
+                -121.894754,
+                49.041805
+              ],
+              [
+                -121.881705,
+                49.041019
+              ],
+              [
+                -121.880714,
+                49.025022
+              ],
+              [
+                -121.849746,
+                49.025012
+              ],
+              [
+                -121.841735,
+                49.028845
+              ],
+              [
+                -121.840909,
+                49.049727
+              ],
+              [
+                -121.81325,
+                49.049319
+              ],
+              [
+                -121.813164,
+                49.040761
+              ],
+              [
+                -121.799928,
+                49.040136
+              ],
+              [
+                -121.799484,
+                49.037515
+              ],
+              [
+                -121.676719,
+                49.038709
+              ],
+              [
+                -121.671384,
+                49.041717
+              ],
+              [
+                -121.666435,
+                49.039964
+              ],
+              [
+                -121.65078,
+                49.052689
+              ],
+              [
+                -121.650029,
+                49.074291
+              ],
+              [
+                -121.662661,
+                49.074462
+              ],
+              [
+                -121.664765,
+                49.08354
+              ],
+              [
+                -121.661826,
+                49.092453
+              ],
+              [
+                -121.651316,
+                49.092429
+              ],
+              [
+                -121.650069,
+                49.100008
+              ],
+              [
+                -121.699988,
+                49.100015
+              ],
+              [
+                -121.700031,
+                49.108484
+              ],
+              [
+                -121.705339,
+                49.112515
+              ],
+              [
+                -121.774999,
+                49.11252
+              ],
+              [
+                -121.775029,
+                49.120601
+              ],
+              [
+                -121.784555,
+                49.120975
+              ],
+              [
+                -121.784339,
+                49.129808
+              ],
+              [
+                -121.775029,
+                49.129849
+              ],
+              [
+                -121.775024,
+                49.149984
+              ],
+              [
+                -121.706092,
+                49.150018
+              ],
+              [
+                -121.70001,
+                49.162502
+              ],
+              [
+                -121.687497,
+                49.162514
+              ],
+              [
+                -121.690338,
+                49.1688
+              ],
+              [
+                -121.675036,
+                49.179438
+              ],
+              [
+                -121.675009,
+                49.187501
+              ],
+              [
+                -121.650075,
+                49.189416
+              ],
+              [
+                -121.650018,
+                49.199992
+              ],
+              [
+                -121.638574,
+                49.200013
+              ],
+              [
+                -121.625037,
+                49.214592
+              ],
+              [
+                -121.62503,
+                49.262896
+              ],
+              [
+                -121.62994,
+                49.263064
+              ],
+              [
+                -121.625025,
+                49.287484
+              ],
+              [
+                -121.597466,
+                49.287522
+              ],
+              [
+                -121.586567,
+                49.293707
+              ],
+              [
+                -121.595889,
+                49.287522
+              ],
+              [
+                -121.575029,
+                49.289446
+              ],
+              [
+                -121.575035,
+                49.320541
+              ],
+              [
+                -121.579798,
+                49.319598
+              ],
+              [
+                -121.574998,
+                49.325016
+              ],
+              [
+                -121.492857,
+                49.325026
+              ],
+              [
+                -121.48425,
+                49.328377
+              ],
+              [
+                -121.487499,
+                49.325026
+              ],
+              [
+                -121.450032,
+                49.325016
+              ],
+              [
+                -121.449974,
+                49.350011
+              ],
+              [
+                -121.42506,
+                49.350005
+              ],
+              [
+                -121.425025,
+                49.337512
+              ],
+              [
+                -121.395604,
+                49.337515
+              ],
+              [
+                -121.390265,
+                49.341104
+              ],
+              [
+                -121.359771,
+                49.342762
+              ],
+              [
+                -121.350031,
+                49.359894
+              ],
+              [
+                -121.350025,
+                49.374986
+              ],
+              [
+                -121.337784,
+                49.37502
+              ],
+              [
+                -121.33607,
+                49.380537
+              ],
+              [
+                -121.339794,
+                49.387507
+              ],
+              [
+                -121.350025,
+                49.387545
+              ],
+              [
+                -121.350032,
+                49.402595
+              ],
+              [
+                -121.365386,
+                49.407521
+              ],
+              [
+                -121.364819,
+                49.412501
+              ],
+              [
+                -121.375025,
+                49.41254
+              ],
+              [
+                -121.375839,
+                49.474026
+              ],
+              [
+                -121.400025,
+                49.475052
+              ],
+              [
+                -121.404931,
+                49.512516
+              ],
+              [
+                -121.450023,
+                49.511292
+              ],
+              [
+                -121.450034,
+                49.487544
+              ],
+              [
+                -121.465477,
+                49.48558
+              ],
+              [
+                -121.467808,
+                49.482079
+              ],
+              [
+                -121.464521,
+                49.451044
+              ],
+              [
+                -121.471975,
+                49.447501
+              ],
+              [
+                -121.475036,
+                49.41254
+              ],
+              [
+                -121.494184,
+                49.411321
+              ],
+              [
+                -121.500072,
+                49.400016
+              ],
+              [
+                -121.522755,
+                49.398014
+              ],
+              [
+                -121.52506,
+                49.387522
+              ],
+              [
+                -121.545499,
+                49.384491
+              ],
+              [
+                -121.549554,
+                49.387517
+              ],
+              [
+                -121.55775,
+                49.385192
+              ],
+              [
+                -121.563232,
+                49.387516
+              ],
+              [
+                -121.560444,
+                49.383803
+              ],
+              [
+                -121.565819,
+                49.387455
+              ],
+              [
+                -121.575027,
+                49.382085
+              ],
+              [
+                -121.575084,
+                49.375023
+              ],
+              [
+                -121.64059,
+                49.374878
+              ],
+              [
+                -121.650029,
+                49.369993
+              ],
+              [
+                -121.65006,
+                49.362523
+              ],
+              [
+                -121.675028,
+                49.36251
+              ],
+              [
+                -121.675085,
+                49.350013
+              ],
+              [
+                -121.750028,
+                49.350011
+              ],
+              [
+                -121.750059,
+                49.337521
+              ],
+              [
+                -121.775027,
+                49.337509
+              ],
+              [
+                -121.775084,
+                49.312514
+              ],
+              [
+                -121.799999,
+                49.312524
+              ],
+              [
+                -121.800053,
+                49.325025
+              ],
+              [
+                -121.845299,
+                49.325016
+              ],
+              [
+                -121.8574,
+                49.32001
+              ],
+              [
+                -121.864422,
+                49.325019
+              ],
+              [
+                -121.924945,
+                49.325023
+              ],
+              [
+                -121.932546,
+                49.3214
+              ],
+              [
+                -121.937018,
+                49.325019
+              ],
+              [
+                -121.975023,
+                49.325022
+              ],
+              [
+                -121.975031,
+                49.275056
+              ],
+              [
+                -122.000025,
+                49.275021
+              ],
+              [
+                -122.000041,
+                49.250032
+              ],
+              [
+                -122.025029,
+                49.250008
+              ],
+              [
+                -122.025041,
+                49.237533
+              ],
+              [
+                -122.050026,
+                49.237513
+              ],
+              [
+                -122.05003,
+                49.225048
+              ],
+              [
+                -122.056182,
+                49.222274
+              ],
+              [
+                -122.097423,
+                49.222518
+              ],
+              [
+                -122.100085,
+                49.200012
+              ],
+              [
+                -122.124999,
+                49.200019
+              ],
+              [
+                -122.12504,
+                49.212511
+              ],
+              [
+                -122.153086,
+                49.212514
+              ],
+              [
+                -122.175024,
+                49.199969
+              ],
+              [
+                -122.200018,
+                49.200032
+              ],
+              [
+                -122.200041,
+                49.294022
+              ],
+              [
+                -122.209367,
+                49.294368
+              ],
+              [
+                -122.207717,
+                49.300012
+              ],
+              [
+                -122.225011,
+                49.300025
+              ],
+              [
+                -122.22504,
+                49.312512
+              ],
+              [
+                -122.274974,
+                49.312512
+              ],
+              [
+                -122.27503,
+                49.322775
+              ],
+              [
+                -122.281144,
+                49.322806
+              ],
+              [
+                -122.276281,
+                49.31895
+              ],
+              [
+                -122.284257,
+                49.307419
+              ],
+              [
+                -122.292537,
+                49.305135
+              ],
+              [
+                -122.309122,
+                49.322959
+              ],
+              [
+                -122.323085,
+                49.323572
+              ],
+              [
+                -122.318039,
+                49.318451
+              ],
+              [
+                -122.325712,
+                49.316425
+              ],
+              [
+                -122.333862,
+                49.31952
+              ],
+              [
+                -122.33128,
+                49.323795
+              ],
+              [
+                -122.339297,
+                49.324025
+              ],
+              [
+                -122.34996,
+                49.321719
+              ],
+              [
+                -122.350069,
+                49.31252
+              ],
+              [
+                -122.375024,
+                49.312513
+              ],
+              [
+                -122.375071,
+                49.300015
+              ],
+              [
+                -122.424992,
+                49.300011
+              ],
+              [
+                -122.425061,
+                49.287519
+              ],
+              [
+                -122.449987,
+                49.287518
+              ],
+              [
+                -122.45004,
+                49.312491
+              ],
+              [
+                -122.4263,
+                49.314812
+              ],
+              [
+                -122.42619,
+                49.32298
+              ],
+              [
+                -122.440986,
+                49.317369
+              ],
+              [
+                -122.448965,
+                49.324912
+              ],
+              [
+                -122.430827,
+                49.333823
+              ],
+              [
+                -122.433193,
+                49.348791
+              ],
+              [
+                -122.46696,
+                49.35001
+              ],
+              [
+                -122.46714,
+                49.341779
+              ],
+              [
+                -122.481021,
+                49.341825
+              ],
+              [
+                -122.481227,
+                49.324268
+              ],
+              [
+                -122.508252,
+                49.324093
+              ],
+              [
+                -122.508643,
+                49.332968
+              ],
+              [
+                -122.522704,
+                49.333445
+              ],
+              [
+                -122.522245,
+                49.350009
+              ],
+              [
+                -122.533694,
+                49.360175
+              ],
+              [
+                -122.580565,
+                49.362875
+              ],
+              [
+                -122.587608,
+                49.369728
+              ],
+              [
+                -122.586401,
+                49.387081
+              ],
+              [
+                -122.600007,
+                49.387529
+              ],
+              [
+                -122.601296,
+                49.395777
+              ],
+              [
+                -122.62227,
+                49.391979
+              ],
+              [
+                -122.649418,
+                49.394123
+              ],
+              [
+                -122.650039,
+                49.375033
+              ],
+              [
+                -122.673528,
+                49.375022
+              ],
+              [
+                -122.675072,
+                49.325026
+              ],
+              [
+                -122.700019,
+                49.325046
+              ],
+              [
+                -122.701506,
+                49.351478
+              ],
+              [
+                -122.715183,
+                49.351456
+              ],
+              [
+                -122.715072,
+                49.362515
+              ],
+              [
+                -122.72503,
+                49.362549
+              ],
+              [
+                -122.725457,
+                49.375022
+              ],
+              [
+                -122.75,
+                49.375022
+              ],
+              [
+                -122.750029,
+                49.378807
+              ],
+              [
+                -122.756232,
+                49.378863
+              ],
+              [
+                -122.756243,
+                49.387518
+              ],
+              [
+                -122.783052,
+                49.387518
+              ],
+              [
+                -122.785377,
+                49.378889
+              ],
+              [
+                -122.796656,
+                49.37887
+              ],
+              [
+                -122.800065,
+                49.37503
+              ],
+              [
+                -122.8362,
+                49.37502
+              ],
+              [
+                -122.838835,
+                49.350466
+              ],
+              [
+                -122.83492,
+                49.350856
+              ],
+              [
+                -122.834534,
+                49.345155
+              ],
+              [
+                -122.84338,
+                49.34026
+              ],
+              [
+                -122.874962,
+                49.337511
+              ],
+              [
+                -122.880602,
+                49.343044
+              ],
+              [
+                -122.890099,
+                49.343043
+              ],
+              [
+                -122.905375,
+                49.324112
+              ],
+              [
+                -122.911771,
+                49.324684
+              ],
+              [
+                -122.907488,
+                49.33068
+              ],
+              [
+                -122.913712,
+                49.333592
+              ],
+              [
+                -122.935049,
+                49.319863
+              ],
+              [
+                -122.939659,
+                49.330243
+              ],
+              [
+                -122.911072,
+                49.346912
+              ],
+              [
+                -122.925009,
+                49.350025
+              ],
+              [
+                -122.925115,
+                49.35449
+              ],
+              [
+                -122.937154,
+                49.354103
+              ],
+              [
+                -122.944182,
+                49.362515
+              ],
+              [
+                -122.975,
+                49.36252
+              ],
+              [
+                -122.979113,
+                49.370333
+              ],
+              [
+                -122.975025,
+                49.387487
+              ],
+              [
+                -122.969162,
+                49.38846
+              ],
+              [
+                -122.958567,
+                49.403434
+              ],
+              [
+                -122.965041,
+                49.415676
+              ],
+              [
+                -122.962784,
+                49.423757
+              ],
+              [
+                -122.95419,
+                49.424148
+              ],
+              [
+                -122.950589,
+                49.428177
+              ],
+              [
+                -122.950027,
+                49.449975
+              ],
+              [
+                -122.942739,
+                49.451052
+              ],
+              [
+                -122.939094,
+                49.463589
+              ],
+              [
+                -122.935154,
+                49.463337
+              ],
+              [
+                -122.938314,
+                49.475016
+              ],
+              [
+                -122.961508,
+                49.475001
+              ],
+              [
+                -122.962761,
+                49.46037
+              ],
+              [
+                -122.975027,
+                49.460055
+              ],
+              [
+                -122.975035,
+                49.450039
+              ],
+              [
+                -122.989692,
+                49.438351
+              ],
+              [
+                -122.984799,
+                49.43366
+              ],
+              [
+                -123.012119,
+                49.378022
+              ],
+              [
+                -123.019945,
+                49.399984
+              ],
+              [
+                -123.025029,
+                49.400048
+              ],
+              [
+                -123.02503,
+                49.419409
+              ],
+              [
+                -123.045514,
+                49.420002
+              ],
+              [
+                -123.045939,
+                49.36111
+              ],
+              [
+                -123.07252,
+                49.361097
+              ],
+              [
+                -123.075048,
+                49.370081
+              ],
+              [
+                -123.086634,
+                49.370058
+              ],
+              [
+                -123.091979,
+                49.375025
+              ],
+              [
+                -123.141621,
+                49.375017
+              ],
+              [
+                -123.140871,
+                49.370045
+              ],
+              [
+                -123.150025,
+                49.370011
+              ],
+              [
+                -123.150061,
+                49.362523
+              ],
+              [
+                -123.182489,
+                49.360438
+              ],
+              [
+                -123.224988,
+                49.362516
+              ],
+              [
+                -123.225035,
+                49.375022
+              ],
+              [
+                -123.249986,
+                49.375014
+              ],
+              [
+                -123.253019,
+                49.378328
+              ],
+              [
+                -123.265916,
+                49.378721
+              ],
+              [
+                -123.266009,
+                49.382409
+              ],
+              [
+                -123.291252,
+                49.379464
+              ],
+              [
+                -123.29462,
+                49.375629
+              ],
+              [
+                -123.292651,
+                49.363071
+              ],
+              [
+                -123.282313,
+                49.351257
+              ],
+              [
+                -123.274162,
+                49.350403
+              ],
+              [
+                -123.273463,
+                49.338857
+              ],
+              [
+                -123.265852,
+                49.328272
+              ],
+              [
+                -123.245732,
+                49.335357
+              ],
+              [
+                -123.207189,
+                49.339515
+              ],
+              [
+                -123.144668,
+                49.318288
+              ],
+              [
+                -123.154061,
+                49.314198
+              ],
+              [
+                -123.161561,
+                49.303214
+              ],
+              [
+                -123.158459,
+                49.295292
+              ],
+              [
+                -123.143561,
+                49.287736
+              ],
+              [
+                -123.153719,
+                49.275929
+              ],
+              [
+                -123.182577,
+                49.273353
+              ],
+              [
+                -123.18803,
+                49.276595
+              ],
+              [
+                -123.210501,
+                49.275786
+              ],
+              [
+                -123.230111,
+                49.281717
+              ],
+              [
+                -123.252041,
+                49.281881
+              ],
+              [
+                -123.269716,
+                49.274516
+              ],
+              [
+                -123.274299,
+                49.261424
+              ],
+              [
+                -123.2815,
+                49.258478
+              ],
+              [
+                -123.249422,
+                49.238184
+              ],
+              [
+                -123.22291,
+                49.201852
+              ],
+              [
+                -123.220618,
+                49.187613
+              ],
+              [
+                -123.208816,
+                49.176001
+              ],
+              [
+                -123.208468,
+                49.128518
+              ],
+              [
+                -123.200032,
+                49.124992
+              ],
+              [
+                -123.198505,
+                49.087064
+              ],
+              [
+                -123.188645,
+                49.080494
+              ],
+              [
+                -123.188543,
+                49.075029
+              ],
+              [
+                -123.15925,
+                49.073513
+              ],
+              [
+                -123.158292,
+                49.064165
+              ],
+              [
+                -123.124859,
+                49.051189
+              ],
+              [
+                -123.143954,
+                49.037523
+              ],
+              [
+                -123.172884,
+                49.025487
+              ],
+              [
+                -123.173497,
+                49.013828
+              ],
+              [
+                -123.150083,
+                49.012517
+              ],
+              [
+                -123.147741,
+                49.015164
+              ],
+              [
+                -123.139582,
+                49.002343
+              ],
+              [
+                -123.123597,
+                49.00201
+              ],
+              [
+                -123.110443,
+                49.016163
+              ],
+              [
+                -123.099287,
+                49.014331
+              ],
+              [
+                -123.095015,
+                49.000012
+              ],
+              [
+                -123.03005,
+                49.000012
+              ],
+              [
+                -123.039176,
+                49.024718
+              ],
+              [
+                -123.050025,
+                49.025038
+              ],
+              [
+                -123.050519,
+                49.03833
+              ],
+              [
+                -123.001277,
+                49.063284
+              ],
+              [
+                -122.911587,
+                49.077178
+              ],
+              [
+                -122.892856,
+                49.073513
+              ],
+              [
+                -122.887805,
+                49.066382
+              ],
+              [
+                -122.892592,
+                49.04085
+              ],
+              [
+                -122.868775,
+                49.021313
+              ],
+              [
+                -122.810478,
+                49.016554
+              ],
+              [
+                -122.77503,
+                49.003456
+              ],
+              [
+                -122.774947,
+                49.011244
+              ],
+              [
+                -122.756839,
+                49.000011
+              ],
+              [
+                -122.033581,
+                49.000012
+              ],
+              [
+                -122.033322,
+                49.006313
+              ]
+            ],
+            [
+              [
+                -121.519437,
+                49.33921
+              ],
+              [
+                -121.502753,
+                49.346276
+              ],
+              [
+                -121.525062,
+                49.334038
+              ],
+              [
+                -121.519437,
+                49.33921
+              ]
+            ],
+            [
+              [
+                -121.516099,
+                49.332444
+              ],
+              [
+                -121.507589,
+                49.339137
+              ],
+              [
+                -121.501435,
+                49.341096
+              ],
+              [
+                -121.516099,
+                49.332444
+              ]
+            ],
+            [
+              [
+                -121.545388,
+                49.343981
+              ],
+              [
+                -121.538755,
+                49.349555
+              ],
+              [
+                -121.534445,
+                49.350501
+              ],
+              [
+                -121.545388,
+                49.343981
+              ]
+            ],
+            [
+              [
+                -123.138897,
+                49.037517
+              ],
+              [
+                -123.121954,
+                49.049446
+              ],
+              [
+                -123.112505,
+                49.046952
+              ],
+              [
+                -123.106871,
+                49.037558
+              ],
+              [
+                -123.138897,
+                49.037517
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -122.903457,
+                49.341753
+              ],
+              [
+                -122.903561,
+                49.341913
+              ],
+              [
+                -122.904234,
+                49.341912
+              ],
+              [
+                -122.904512,
+                49.341542
+              ],
+              [
+                -122.905065,
+                49.341349
+              ],
+              [
+                -122.905595,
+                49.341471
+              ],
+              [
+                -122.905687,
+                49.341029
+              ],
+              [
+                -122.905397,
+                49.340189
+              ],
+              [
+                -122.905137,
+                49.339957
+              ],
+              [
+                -122.904618,
+                49.339903
+              ],
+              [
+                -122.903804,
+                49.340247
+              ],
+              [
+                -122.903457,
+                49.341753
+              ]
+            ]
+          ]
+        ]
+      },
+      "collection": "hrdem-lidar",
+      "properties": {
+        "created": "2024-01-16T14:29:33Z",
+        "updated": "2026-11-26T15:45:04Z",
+        "datetime": "2016-09-12T12:00:00Z",
+        "proj:code": "EPSG:3979",
+        "proj:epsg": 3979,
+        "collection": "hrdem-lidar",
+        "proj:shape": [
+          101050,
+          161217
+        ],
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -1843342.0,
+                402958.0
+              ],
+              [
+                -1843342.0,
+                504008.0
+              ],
+              [
+                -2004559.0,
+                504008.0
+              ],
+              [
+                -2004559.0,
+                402958.0
+              ],
+              [
+                -1843342.0,
+                402958.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          1.0,
+          0.0,
+          -2004559.0,
+          0.0,
+          -1.0,
+          504008.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.2.0/schema.json"
+      ]
+    },
+    {
+      "id": "VILLE_VANCOUVER-VILLE_VANCOUVER-1m",
+      "bbox": [
+        -123.224541,
+        49.198358,
+        -123.023167,
+        49.31617
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar/items/VILLE_VANCOUVER-VILLE_VANCOUVER-1m"
+        }
+      ],
+      "assets": {
+        "dsm": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/VILLE_VANCOUVER-VILLE_VANCOUVER-1m-dsm.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Digital Surface Model (COG) / Modèle numérique de surface (COG)",
+          "nodata": -32767.0,
+          "data_type": "float32",
+          "description": "Digital Surface Model derived from Airborne LiDAR acquisition / Modèle numérique de surface dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "dtm": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/VILLE_VANCOUVER-VILLE_VANCOUVER-1m-dtm.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Digital Terrain Model (COG) / Modèle numérique de terrain (COG)",
+          "nodata": -32767.0,
+          "data_type": "float32",
+          "description": "Digital Terrain Model derived from Airborne LiDAR acquisition / Modèle numérique de terrain dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "extent": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/VILLE_VANCOUVER-VILLE_VANCOUVER-1m-extent.geojson",
+          "type": "application/geo+json",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Boundary of the LiDAR project extent / Limite de l'étendue du projet LiDAR",
+          "description": "Boundary of the the available data / Limite des données disponibles"
+        },
+        "dsm-vrt": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/VILLE_VANCOUVER-VILLE_VANCOUVER-1m-dsm.vrt",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Digital Surface Model (VRT) / Modèle numérique de surface (VRT)",
+          "description": "Digital Surface Model derived from Airborne LiDAR acquisition / Modèle numérique de surface dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "dtm-vrt": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/VILLE_VANCOUVER-VILLE_VANCOUVER-1m-dtm.vrt",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Digital Terrain Model (VRT) / Modèle numérique de terrain (VRT)",
+          "description": "Digital Terrain Model derived from Airborne LiDAR acquisition / Modèle numérique de terrain dérivé de l'acquisition LiDAR aéroporté"
+        },
+        "coverage": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/VILLE_VANCOUVER-VILLE_VANCOUVER-1m-coverage.gpkg",
+          "type": "application/geopackage+sqlite3",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Data Coverage / Couverture des données",
+          "description": "Detailed vector extent of the DEM coverage / Étendues vectorielles détaillées de la couverture des MNE"
+        },
+        "thumbnail": {
+          "href": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/VILLE_VANCOUVER-VILLE_VANCOUVER-1m-thumbnail.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail / Aperçu",
+          "description": "Thumbnail of the DEM / Aperçu de la couverture du MNE"
+        }
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -123.222226,
+                49.236266
+              ],
+              [
+                -123.199333,
+                49.220702
+              ],
+              [
+                -123.162824,
+                49.213188
+              ],
+              [
+                -123.133448,
+                49.198358
+              ],
+              [
+                -123.114246,
+                49.204691
+              ],
+              [
+                -123.07507,
+                49.208541
+              ],
+              [
+                -123.023441,
+                49.200721
+              ],
+              [
+                -123.023167,
+                49.294561
+              ],
+              [
+                -123.097908,
+                49.299586
+              ],
+              [
+                -123.141659,
+                49.31617
+              ],
+              [
+                -123.16446,
+                49.316146
+              ],
+              [
+                -123.164807,
+                49.28202
+              ],
+              [
+                -123.221993,
+                49.282772
+              ],
+              [
+                -123.224541,
+                49.272676
+              ],
+              [
+                -123.215085,
+                49.26709
+              ],
+              [
+                -123.215398,
+                49.258391
+              ],
+              [
+                -123.196596,
+                49.256171
+              ],
+              [
+                -123.19665,
+                49.250286
+              ],
+              [
+                -123.204573,
+                49.24913
+              ],
+              [
+                -123.196819,
+                49.245937
+              ],
+              [
+                -123.196894,
+                49.235236
+              ],
+              [
+                -123.219968,
+                49.239611
+              ],
+              [
+                -123.222226,
+                49.236266
+              ]
+            ]
+          ]
+        ]
+      },
+      "collection": "hrdem-lidar",
+      "properties": {
+        "created": "2024-01-16T14:29:10Z",
+        "updated": "2026-11-26T15:57:52Z",
+        "datetime": "2013-02-19T12:00:00Z",
+        "proj:code": "EPSG:3979",
+        "proj:epsg": 3979,
+        "collection": "hrdem-lidar",
+        "proj:shape": [
+          35645,
+          30868
+        ],
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -1965153.0,
+                455067.0
+              ],
+              [
+                -1965153.0,
+                490712.0
+              ],
+              [
+                -1996021.0,
+                490712.0
+              ],
+              [
+                -1996021.0,
+                455067.0
+              ],
+              [
+                -1965153.0,
+                455067.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          1.0,
+          0.0,
+          -1996021.0,
+          0.0,
+          -1.0,
+          490712.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.2.0/schema.json"
+      ]
+    }
+  ],
+  "numberMatched": 3,
+  "numberReturned": 3
+}
