@@ -50,6 +50,18 @@ https://github.com/user-attachments/assets/2bd0ea82-5ed8-4ef1-8291-0c27728121c5
 
 All pictures, the clip and the trailer are from the game.
 
+## By the numbers
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| **100 km**<br>of lanes to drive | **1,822**<br>street-front buildings | **4,267**<br>shopfront sections | **116**<br>crossings with working lights |
+| **20,018**<br>pieces of building detail | **1,300+**<br>trees | **241 km/h**<br>reached on Burrard Bridge | **0 of 529**<br>traffic crossings on a red light |
+
+- **The first map script to this release took one week**, from 24 to 31 December 2026, and more than 60 numbered builds.
+- **Driving every lane once would take about two hours** at 50 km/h.
+- **There's three times more code for building Vancouver than for driving in it:** about 33,000 lines of Python against 10,000 lines of C++.
+- **Three AIs took turns building it.** Claude, Codex and Google Antigravity shared one folder and left each other handoff notes.
+
 ## Play on Windows
 
 1. Download `Granville-Vancouver-Drive-Windows.zip` from [**Releases**](../../releases/latest).
@@ -99,7 +111,7 @@ Windows may say the publisher is unknown, because the game isn't signed. If the 
 
 ### What's in this repository
 
-About 10,000 lines of C++ game code, 34,000 lines of Python city tools, and the map data. The 4.5 GB of Unreal models, textures and levels isn't included, so **you can read the code here but can't rebuild the game from it**. To play, use the download.
+About 10,000 lines of C++ game code, 33,000 lines of Python city tools, and the map data. The 4.5 GB of Unreal models, textures and levels isn't included, so **you can read the code here but can't rebuild the game from it**. To play, use the download.
 
 ## Known issues
 
